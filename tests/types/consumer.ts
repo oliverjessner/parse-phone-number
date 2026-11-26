@@ -1,9 +1,9 @@
-import { createPhoneParser, PhoneParseError, type PhoneNumber, type ParseResult, type ValidationResult } from 'parse-phone-number';
-import AT from 'parse-phone-number/countries/AT';
-import DE from 'parse-phone-number/countries/DE';
-import { parsePhoneNumber, parsePhoneNumberOrThrow, validatePhoneNumber, formatPhoneNumber, phoneParser } from 'parse-phone-number/all';
-import { editPhoneInput, createPhoneInput } from 'parse-phone-number/input';
-import { extractPhoneNumbers, iteratePhoneNumbers } from 'parse-phone-number/extract';
+import { createPhoneParser, PhoneParseError, type PhoneNumber, type ParseResult, type ValidationResult } from '@oliverj/parse-phone-number';
+import AT from '@oliverj/parse-phone-number/countries/AT';
+import DE from '@oliverj/parse-phone-number/countries/DE';
+import { parsePhoneNumber, parsePhoneNumberOrThrow, validatePhoneNumber, formatPhoneNumber, phoneParser } from '@oliverj/parse-phone-number/all';
+import { editPhoneInput, createPhoneInput } from '@oliverj/parse-phone-number/input';
+import { extractPhoneNumbers, iteratePhoneNumbers } from '@oliverj/parse-phone-number/extract';
 
 const phone = createPhoneParser({ countries: [AT, DE] });
 const result: ParseResult = phone.parse('+431234567890', {defaultCountry:'AT'});

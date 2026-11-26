@@ -8,12 +8,12 @@ network activity, environment-specific imports or automatic logs are required.
 
 | Entry | Exports |
 | --- | --- |
-| `parse-phone-number` | `createPhoneParser`, `PhoneParseError` |
-| `parse-phone-number/all` | The same two exports, `phoneParser`, `parsePhoneNumber`, `parsePhoneNumberOrThrow`, `validatePhoneNumber`, `formatPhoneNumber`, `getMetadataInfo` |
-| `parse-phone-number/countries/AT` | Default country metadata; replace `AT` with a supported plan ID |
-| `parse-phone-number/input` | `editPhoneInput`, `createPhoneInput` |
-| `parse-phone-number/extract` | `extractPhoneNumbers`, `iteratePhoneNumbers` |
-| `parse-phone-number/package.json` | Package manifest |
+| `@oliverj/parse-phone-number` | `createPhoneParser`, `PhoneParseError` |
+| `@oliverj/parse-phone-number/all` | The same two exports, `phoneParser`, `parsePhoneNumber`, `parsePhoneNumberOrThrow`, `validatePhoneNumber`, `formatPhoneNumber`, `getMetadataInfo` |
+| `@oliverj/parse-phone-number/countries/AT` | Default country metadata; replace `AT` with a supported plan ID |
+| `@oliverj/parse-phone-number/input` | `editPhoneInput`, `createPhoneInput` |
+| `@oliverj/parse-phone-number/extract` | `extractPhoneNumbers`, `iteratePhoneNumbers` |
+| `@oliverj/parse-phone-number/package.json` | Package manifest |
 
 Other internal paths are intentionally not public exports. Nongeographic IDs
 have the form `001-800`. Full supported IDs are recorded in the metadata manifest.

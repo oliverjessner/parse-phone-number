@@ -6,10 +6,11 @@ Structural validity never proves that a number is assigned, reachable, owned by 
 
 ## Installation and runtime
 
-This checkout prepares version **0.1.0** for publication; no registry release is part of this work. Install the locally verified artifact:
+This checkout prepares **`@oliverj/parse-phone-number` 0.1.0** for publication. Build and verify a fresh scoped artifact before installing it locally:
 
 ```sh
-npm install ./artifacts/parse-phone-number-0.1.0.tgz
+npm run package:verify
+npm install ./artifacts/oliverj-parse-phone-number-0.1.0.tgz
 ```
 
 Node.js **26.0.0 or later**. Native ESM only; use `import`. Browsers must support the adopted ECMAScript 2026 `Map.prototype.getOrInsertComputed` method; there is no polyfill or legacy build. See the [tested compatibility matrix](docs/compatibility.md).
@@ -17,10 +18,10 @@ Node.js **26.0.0 or later**. Native ESM only; use `import`. Browsers must suppor
 ## Start with individual countries
 
 ```js
-import { createPhoneParser } from 'parse-phone-number'
-import AT from 'parse-phone-number/countries/AT'
-import DE from 'parse-phone-number/countries/DE'
-import CH from 'parse-phone-number/countries/CH'
+import { createPhoneParser } from '@oliverj/parse-phone-number'
+import AT from '@oliverj/parse-phone-number/countries/AT'
+import DE from '@oliverj/parse-phone-number/countries/DE'
+import CH from '@oliverj/parse-phone-number/countries/CH'
 
 const phone = createPhoneParser({ countries: [AT, DE, CH] })
 // Google's documented Austrian mobile example, not a reachability claim.
@@ -41,7 +42,7 @@ import {
   parsePhoneNumberOrThrow,
   validatePhoneNumber,
   formatPhoneNumber
-} from 'parse-phone-number/all'
+} from '@oliverj/parse-phone-number/all'
 
 const parsed = parsePhoneNumberOrThrow('+43 664 123456')
 console.log(formatPhoneNumber(parsed, { format: 'tel' })) // tel:+43664123456
@@ -105,12 +106,12 @@ phone.format(number, { format: 'E.164' })          // +43664123456
 phone.format(number, { format: 'tel' })           // tel:+43664123456;ext=42
 ```
 
-Extensions are separate strings; E.164 excludes them. Italian leading zeros are retained. Nongeographic numbers have a `numberingPlan`, for example `001-800`, without an ISO `country`: import `parse-phone-number/countries/001-800` for a subset. Prefix transforms follow pinned plan rules and are reported in diagnostics. No plus sign or missing subscriber digits are guessed.
+Extensions are separate strings; E.164 excludes them. Italian leading zeros are retained. Nongeographic numbers have a `numberingPlan`, for example `001-800`, without an ISO `country`: import `@oliverj/parse-phone-number/countries/001-800` for a subset. Prefix transforms follow pinned plan rules and are reported in diagnostics. No plus sign or missing subscriber digits are guessed.
 
 Supported digits are ASCII, Arabic-Indic, Extended Arabic-Indic, Devanagari and fullwidth decimal digits. Other digit scripts and vanity letters are rejected. `tel:` URIs with global numbers and `;ext=` are supported. Local `phone-context` scopes need an explicit application mapping; they are not inherently dialable prefixes ([RFC 3966](https://www.rfc-editor.org/rfc/rfc3966#section-5.1.5)):
 
 ```js
-import US from 'parse-phone-number/countries/US'
+import US from '@oliverj/parse-phone-number/countries/US'
 const local = createPhoneParser({
   countries: [US],
   phoneContexts: { '+1-213': '+1213' } // Explicit known local dialing-plan mapping.
@@ -123,7 +124,7 @@ Unmapped numeric/domain contexts return `UNSUPPORTED_PHONE_CONTEXT`; malformed U
 ## Input editing
 
 ```js
-import { editPhoneInput } from 'parse-phone-number/input'
+import { editPhoneInput } from '@oliverj/parse-phone-number/input'
 
 const next = editPhoneInput(phone,
   { value: '0664 123456', selectionStart: 4, selectionEnd: 4 },
@@ -138,7 +139,7 @@ The editing algorithm uses no DOM or framework. It handles selections, middle ed
 ## Find numbers in text
 
 ```js
-import { extractPhoneNumbers, iteratePhoneNumbers } from 'parse-phone-number/extract'
+import { extractPhoneNumbers, iteratePhoneNumbers } from '@oliverj/parse-phone-number/extract'
 
 const text = '📞 Austria: +43 664 123456; call later.'
 const matches = extractPhoneNumbers(text, { parser: phone })

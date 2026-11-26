@@ -7,6 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
+const packageName = JSON.parse(await readFile(path.join(root, 'package.json'), 'utf8')).name;
 const temporary = await mkdtemp(path.join(tmpdir(), 'parse-phone-number-package-'));
 const artifacts = path.join(root, 'artifacts');
 await mkdir(artifacts, { recursive: true });
@@ -18,8 +19,9 @@ try {
   const tarball = path.join(artifacts, packed.filename);
   await writeFile(path.join(temporary, 'package.json'), JSON.stringify({ private: true, type: 'module' }));
   run('npm', ['install', '--ignore-scripts', '--no-audit', '--no-fund', '--omit=dev', tarball], temporary);
-  const installedRoot = path.join(temporary, 'node_modules', 'parse-phone-number');
+  const installedRoot = path.join(temporary, 'node_modules', ...packageName.split('/'));
   const manifest = JSON.parse(await readFile(path.join(installedRoot, 'package.json'), 'utf8'));
+  assert.equal(manifest.name, packageName, 'installed package identity must match the checkout');
   for (const key of ['dependencies', 'peerDependencies', 'optionalDependencies']) {
     assert.equal(Object.keys(manifest[key] ?? {}).length, 0, `${key} must be empty`);
   }
@@ -50,13 +52,13 @@ try {
   for (const id of countryIds) assert.ok((await readFile(path.join(installedRoot, 'countries', id + '.d.ts'), 'utf8')).includes('export'), `${id} must have declarations`);
   const consumer = `
     import assert from 'node:assert/strict';
-    import { createPhoneParser, PhoneParseError } from 'parse-phone-number';
-    import AT from 'parse-phone-number/countries/AT';
-    import DE from 'parse-phone-number/countries/DE';
-    import CH from 'parse-phone-number/countries/CH';
-    import { parsePhoneNumber, parsePhoneNumberOrThrow, validatePhoneNumber, formatPhoneNumber, phoneParser } from 'parse-phone-number/all';
-    import { editPhoneInput, createPhoneInput } from 'parse-phone-number/input';
-    import { extractPhoneNumbers, iteratePhoneNumbers } from 'parse-phone-number/extract';
+    import { createPhoneParser, PhoneParseError } from ${JSON.stringify(packageName)};
+    import AT from ${JSON.stringify(`${packageName}/countries/AT`)};
+    import DE from ${JSON.stringify(`${packageName}/countries/DE`)};
+    import CH from ${JSON.stringify(`${packageName}/countries/CH`)};
+    import { parsePhoneNumber, parsePhoneNumberOrThrow, validatePhoneNumber, formatPhoneNumber, phoneParser } from ${JSON.stringify(`${packageName}/all`)};
+    import { editPhoneInput, createPhoneInput } from ${JSON.stringify(`${packageName}/input`)};
+    import { extractPhoneNumbers, iteratePhoneNumbers } from ${JSON.stringify(`${packageName}/extract`)};
     const phone = createPhoneParser({countries: [AT, DE, CH]});
     const example = '+' + AT.callingCode + AT.types.fixedLine.example;
     const parsed = phone.parse(example);
@@ -78,7 +80,7 @@ try {
     assert.equal([...iteratePhoneNumbers(text, {parser: phone})].length, 1);
     const countryIds = ${JSON.stringify(countryIds)};
     for (const id of countryIds) {
-      const { default: country } = await import('parse-phone-number/countries/' + id);
+      const { default: country } = await import(${JSON.stringify(`${packageName}/countries/`)} + id);
       assert.equal(country.id, id);
       assert.match(country.callingCode, /^\\d{1,3}$/u);
     }
@@ -90,7 +92,7 @@ try {
   const tsc = path.join(root, 'node_modules/typescript/bin/tsc');
   run(process.execPath, [tsc, '--strict', '--noEmit', '--module', 'nodenext', '--moduleResolution', 'nodenext', '--target', 'esnext', '--lib', 'esnext,dom', 'consumer.ts'], temporary);
   const dependencies = JSON.parse(run('npm', ['ls', '--omit=dev', '--all', '--json'], temporary));
-  assert.deepEqual(Object.keys(dependencies.dependencies['parse-phone-number'].dependencies ?? {}), []);
+  assert.deepEqual(Object.keys(dependencies.dependencies[packageName].dependencies ?? {}), []);
   const report = {
     generatedAt: new Date().toISOString(), node: process.version, npm: run('npm', ['--version'], root).trim(),
     name: manifest.name, version: manifest.version, filename: packed.filename,

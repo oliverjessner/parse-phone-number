@@ -44,7 +44,7 @@ A country module default-exports a data object. It has `id` (for example `AT`),
 `country` (a geographic ISO/CLDR region code), `callingCode`, dialing-prefix
 fields, `general`, `types`, `formats`, `coverage`, `provenance` and
 `callingCodeRegions`. Nongeographic plans use IDs such as `001-800` and omit
-`country`; import them as `parse-phone-number/countries/001-800`.
+`country`; import them as `@oliverj/parse-phone-number/countries/001-800`.
 
 - Patterns are full upstream regular-expression strings with layout whitespace
   removed. General and type patterns match the entire national significant

@@ -1,8 +1,12 @@
 {
-    "name": "parse-phone-number",
+    "name": "@oliverj/parse-phone-number",
     "version": "0.1.0",
     "description": "Offline phone parsing, explicit validation and composable country metadata. Native ESM, zero runtime dependencies.",
     "license": "MIT",
+    "publishConfig": {
+        "access": "public",
+        "registry": "https://registry.npmjs.org/"
+    },
     "homepage": "https://github.com/oliverjessner/parse-phone-number#readme",
     "bugs": {
         "url": "https://github.com/oliverjessner/parse-phone-number/issues"

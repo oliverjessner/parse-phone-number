@@ -76,7 +76,7 @@ inputFormat.addEventListener('change',()=>{if(inputFormat.checked)applyEdit({inp
 text.addEventListener('input',renderExtraction);
 for(const button of document.querySelectorAll('[data-example]'))button.addEventListener('click',()=>{input.value=example(button.dataset.example);if(button.dataset.example!=='001-800')country.value=button.dataset.example;render();});
 byId('copy').addEventListener('click',async()=>{
-  const reproduction=`// Metadata: ${phone.getMetadataInfo().source} ${phone.getMetadataInfo().version}\nimport { parsePhoneNumber, validatePhoneNumber } from 'parse-phone-number/all';\n\nconst input = ${json(input.value)};\nconst options = ${json(options())};\nconsole.log(parsePhoneNumber(input, options));\nconsole.log(validatePhoneNumber(input, options));\n`;
+  const reproduction=`// Metadata: ${phone.getMetadataInfo().source} ${phone.getMetadataInfo().version}\nimport { parsePhoneNumber, validatePhoneNumber } from '@oliverj/parse-phone-number/all';\n\nconst input = ${json(input.value)};\nconst options = ${json(options())};\nconsole.log(parsePhoneNumber(input, options));\nconsole.log(validatePhoneNumber(input, options));\n`;
   try{await navigator.clipboard.writeText(reproduction);byId('copy-status').textContent='Copied';}catch{byId('copy-status').textContent='Clipboard unavailable';}
 });
 input.value=example('AT');

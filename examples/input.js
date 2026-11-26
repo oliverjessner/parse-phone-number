@@ -1,4 +1,4 @@
-// In an installed application, use 'parse-phone-number' and its /input and /countries subpaths.
+// In an installed application, use '@oliverj/parse-phone-number' and its /input and /countries subpaths.
 import { createPhoneParser } from '../src/index.js';
 import AT from '../countries/AT.js';
 import DE from '../countries/DE.js';

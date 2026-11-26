@@ -7,9 +7,9 @@ offline and have no access to the DOM or network.
 ## Editing API
 
 ```js
-import { createPhoneParser } from 'parse-phone-number'
-import AT from 'parse-phone-number/countries/AT'
-import { createPhoneInput, editPhoneInput } from 'parse-phone-number/input'
+import { createPhoneParser } from '@oliverj/parse-phone-number'
+import AT from '@oliverj/parse-phone-number/countries/AT'
+import { createPhoneInput, editPhoneInput } from '@oliverj/parse-phone-number/input'
 
 const parser = createPhoneParser({ countries: [AT] })
 const input = createPhoneInput(parser)
@@ -91,10 +91,10 @@ bundler:
 <label>Country <select id="country"><option>AT</option><option>DE</option></select></label>
 <output id="state"></output>
 <script type="module">
-  import { createPhoneParser } from 'parse-phone-number'
-  import AT from 'parse-phone-number/countries/AT'
-  import DE from 'parse-phone-number/countries/DE'
-  import { createPhoneInput } from 'parse-phone-number/input'
+  import { createPhoneParser } from '@oliverj/parse-phone-number'
+  import AT from '@oliverj/parse-phone-number/countries/AT'
+  import DE from '@oliverj/parse-phone-number/countries/DE'
+  import { createPhoneInput } from '@oliverj/parse-phone-number/input'
 
   const parser = createPhoneParser({ countries: [AT, DE] })
   const helper = createPhoneInput(parser)
@@ -147,10 +147,10 @@ transactional undo should retain their own sequence of field states.
 ## Extraction API
 
 ```js
-import { createPhoneParser } from 'parse-phone-number'
-import AT from 'parse-phone-number/countries/AT'
-import DE from 'parse-phone-number/countries/DE'
-import { extractPhoneNumbers, iteratePhoneNumbers } from 'parse-phone-number/extract'
+import { createPhoneParser } from '@oliverj/parse-phone-number'
+import AT from '@oliverj/parse-phone-number/countries/AT'
+import DE from '@oliverj/parse-phone-number/countries/DE'
+import { extractPhoneNumbers, iteratePhoneNumbers } from '@oliverj/parse-phone-number/extract'
 
 const parser = createPhoneParser({ countries: [AT, DE] })
 const text = '😀 Call (+43 664 123456 ext. 42), or +49 30 123456.'
