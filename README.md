@@ -4,13 +4,12 @@ Parse, normalize, validate, format and find phone numbers offline, with explicit
 
 Structural validity never proves that a number is assigned, reachable, owned by a person, or safe to contact.
 
-## Installation and runtime
+## Install
 
-This checkout prepares **`@oliverj/parse-phone-number` 0.1.0** for publication. Build and verify a fresh scoped artifact before installing it locally:
+Install the package from npm:
 
 ```sh
-npm run package:verify
-npm install ./artifacts/oliverj-parse-phone-number-0.1.0.tgz
+npm install @oliverj/parse-phone-number
 ```
 
 Node.js **26.0.0 or later**. Native ESM only; use `import`. Browsers must support the adopted ECMAScript 2026 `Map.prototype.getOrInsertComputed` method; there is no polyfill or legacy build. See the [tested compatibility matrix](docs/compatibility.md).
@@ -157,17 +156,9 @@ Offsets are UTF-16 indices into the unchanged text, with an exclusive `end`. Nat
 
 Default limits are 1,000,000 UTF-16 units and 10,000 scanned candidates; each candidate is capped at 256 units. Limits fail explicitly. For large sources use a bounded iterator, abort between steps or split at paragraph boundaries while retaining each chunk's source offset. See the [extraction contract](docs/input-extraction.md).
 
-## Metadata and maintenance
+## Numbering-plan data
 
-Data comes from [Google libphonenumber v9.0.44](https://github.com/google/libphonenumber/tree/v9.0.44), pinned to commit `2a2aee91ebd03897a1d3894692b3e553bff35944`, source date **2026-11-18**. The separate generation date is **2026-11-26**. `phone.getMetadataInfo()` exposes provenance, checksum, schema version, loaded coverage and snapshot information. See the [reproducible pipeline, updates and schema](docs/metadata.md).
-
-```sh
-npm run metadata:check
-npm run metadata:generate
-npm run metadata:update -- --version v9.0.44
-```
-
-Generation is offline; only the explicit update command downloads data. Updates produce a reviewable rule-change summary and never modify a previously published package. Metadata retains its [Apache-2.0 license and notices](THIRD_PARTY_NOTICES.md); library code is MIT.
+Data comes from [Google libphonenumber v9.0.44](https://github.com/google/libphonenumber/tree/v9.0.44), source date **2026-11-18**. `phone.getMetadataInfo()` identifies the numbering-plan snapshot and loaded countries. Numbering metadata is licensed under [Apache-2.0](metadata/upstream/LICENSE); library code is MIT.
 
 ## Compatibility, sizes and benchmarks
 
@@ -185,51 +176,6 @@ Native browser checks passed on Chromium **159.0.8154.6**, Firefox **159.0** and
 | Extraction module, without parser/data | 3,204 | 1,537 |
 
 Measured using esbuild 0.27.0 with `target: esnext`, minification and gzip level 9. AT and DACH build graphs contain exactly one and three country modules. On Node 26.13.1 / Apple M2 Pro, a separate timing run over 46 upstream examples from 16 countries measured median **290,507 international parses/s**, **212,207 strict validations/s**, **226,378 formats/s**, **71,260 two-number extractions/s** and **86,573 input pastes/s**. Each scenario used 1,000 warmups and five repeats of 5,000 operations. These local measurements are not service-level guarantees; complete source/Brotli sizes, all scenarios and raw evidence are linked above.
-
-## Local playground and checks
-
-Run these commands from the repository checkout:
-
-```sh
-npm ci
-npm test
-npm run metadata:check
-npm run package:verify
-npm run measure
-npm run benchmark
-npx playwright install chromium firefox webkit
-npm run browser:check
-npm run playground
-```
-
-The playground prints its local URL and shows every validation check, normalized formats, diagnostics and loaded metadata. It copies a minimal reproduction; all presets use upstream examples. `package:verify` builds a real tarball, installs it in a fresh consumer, imports all country paths and type-checks installed declarations. `npm pack --ignore-scripts` builds the package directly. Nothing publishes automatically.
-
-## Publish to npm
-
-From the checkout, install development tools with `npm ci` if needed, then run:
-
-```sh
-npm login --registry=https://registry.npmjs.org/
-npm run publish:npm
-```
-
-The script runs tests, verifies the metadata, builds and installs a fresh tarball,
-and checks its public exports and types. It verifies the package name, version
-and SHA-256 before publishing exactly those bytes publicly to npm. Any failed
-check stops publication. npm handles authentication and two-factor prompts in
-your terminal. The script does not change versions, commit or push.
-
-To perform the same checks and preview the npm publication without uploading:
-
-```sh
-npm run publish:npm -- --dry-run
-```
-
-Optional arguments are `--tag next` and `--otp <code>` (the `--tag=next` and
-`--otp=<code>` forms also work). A dry-run does not confirm registry ownership or
-publish permissions. For later releases, update the package version, lockfile
-and changelog first; npm cannot reuse an already published name/version pair.
-See the [npm publish documentation](https://docs.npmjs.com/cli/v11/commands/npm-publish/).
 
 ## Limits
 
