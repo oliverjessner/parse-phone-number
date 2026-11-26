@@ -70,6 +70,7 @@
         "metadata:check": "node scripts/metadata-generate.js --check",
         "metadata:update": "node scripts/metadata-update.js",
         "package:verify": "node scripts/verify-package.js",
+        "publish:npm": "node scripts/publish.js",
         "benchmark": "node scripts/benchmark.js",
         "measure": "node scripts/measure-bundles.js",
         "browser:check": "node scripts/check-browser.js",

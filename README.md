@@ -203,6 +203,33 @@ npm run playground
 
 The playground prints its local URL and shows every validation check, normalized formats, diagnostics and loaded metadata. It copies a minimal reproduction; all presets use upstream examples. `package:verify` builds a real tarball, installs it in a fresh consumer, imports all country paths and type-checks installed declarations. `npm pack --ignore-scripts` builds the package directly. Nothing publishes automatically.
 
+## Publish to npm
+
+From the checkout, install development tools with `npm ci` if needed, then run:
+
+```sh
+npm login --registry=https://registry.npmjs.org/
+npm run publish:npm
+```
+
+The script runs tests, verifies the metadata, builds and installs a fresh tarball,
+and checks its public exports and types. It verifies the package name, version
+and SHA-256 before publishing exactly those bytes publicly to npm. Any failed
+check stops publication. npm handles authentication and two-factor prompts in
+your terminal. The script does not change versions, commit or push.
+
+To perform the same checks and preview the npm publication without uploading:
+
+```sh
+npm run publish:npm -- --dry-run
+```
+
+Optional arguments are `--tag next` and `--otp <code>` (the `--tag=next` and
+`--otp=<code>` forms also work). A dry-run does not confirm registry ownership or
+publish permissions. For later releases, update the package version, lockfile
+and changelog first; npm cannot reuse an already published name/version pair.
+See the [npm publish documentation](https://docs.npmjs.com/cli/v11/commands/npm-publish/).
+
 ## Limits
 
 This is one dated numbering-plan snapshot, not an assignment database. Short/emergency codes, carrier/geocoding lookup, reachability, vanity numbers, automatic phone-context resolution, URI subaddresses and arbitrary carrier-code output options are excluded. Parsing is limited to 512 UTF-16 units, editing to 1,024 units and extensions to 20 digits. Extraction does not infer adjacent numbers separated only by whitespace. Browser bare imports require bundling or an application-provided module mapping; no CDN is needed. CommonJS and older engines are unsupported.
