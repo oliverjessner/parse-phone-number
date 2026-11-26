@@ -1,0 +1,406 @@
+TAP version 13
+# Subtest: parse is interpretation, possible is length, strict is full rules
+ok 1 - parse is interpretation, possible is length, strict is full rules
+  ---
+  duration_ms: 2.157
+  type: 'test'
+  ...
+# Subtest: invalid user input never escapes the nonthrowing APIs
+ok 2 - invalid user input never escapes the nonthrowing APIs
+  ---
+  duration_ms: 0.770542
+  type: 'test'
+  ...
+# Subtest: the full convenience entry has precisely the factory contract
+ok 3 - the full convenience entry has precisely the factory contract
+  ---
+  duration_ms: 39.738791
+  type: 'test'
+  ...
+# Subtest: missing countries and missing rules remain explicit
+ok 4 - missing countries and missing rules remain explicit
+  ---
+  duration_ms: 1.194959
+  type: 'test'
+  ...
+# Subtest: application policy and canonical source spelling are separate checks
+ok 5 - application policy and canonical source spelling are separate checks
+  ---
+  duration_ms: 0.502583
+  type: 'test'
+  ...
+# Subtest: ambiguous number types do not silently satisfy an exclusive type policy
+ok 6 - ambiguous number types do not silently satisfy an exclusive type policy
+  ---
+  duration_ms: 3.596875
+  type: 'test'
+  ...
+# Subtest: national prefixes are plan-specific and Italy retains significant zeros
+ok 7 - national prefixes are plan-specific and Italy retains significant zeros
+  ---
+  duration_ms: 2.286667
+  type: 'test'
+  ...
+# Subtest: country context never overrides an explicit calling code and no plus is guessed
+ok 8 - country context never overrides an explicit calling code and no plus is guessed
+  ---
+  duration_ms: 0.15425
+  type: 'test'
+  ...
+# Subtest: partial NANP data resolves unloaded countries rather than misassigning them
+ok 9 - partial NANP data resolves unloaded countries rather than misassigning them
+  ---
+  duration_ms: 1.320875
+  type: 'test'
+  ...
+# Subtest: nongeographic plans have no required ISO country
+ok 10 - nongeographic plans have no required ISO country
+  ---
+  duration_ms: 0.170334
+  type: 'test'
+  ...
+# Subtest: all four formats and extensions have stable roundtrips
+ok 11 - all four formats and extensions have stable roundtrips
+  ---
+  duration_ms: 1.125917
+  type: 'test'
+  ...
+# Subtest: phone-context is repeatable and explicit unsupported URI semantics are reported
+ok 12 - phone-context is repeatable and explicit unsupported URI semantics are reported
+  ---
+  duration_ms: 3.900958
+  type: 'test'
+  ...
+# Subtest: Unicode digit normalization is controlled, never a generic non-digit strip
+ok 13 - Unicode digit normalization is controlled, never a generic non-digit strip
+  ---
+  duration_ms: 1.464792
+  type: 'test'
+  ...
+# Subtest: short, long and length-gap results reflect the actual available rules
+ok 14 - short, long and length-gap results reflect the actual available rules
+  ---
+  duration_ms: 1.317375
+  type: 'test'
+  ...
+# Subtest: parser instances isolate configuration, metadata and repeated results
+ok 15 - parser instances isolate configuration, metadata and repeated results
+  ---
+  duration_ms: 2.502416
+  type: 'test'
+  ...
+# Subtest: configuration and programming errors are visible
+ok 16 - configuration and programming errors are visible
+  ---
+  duration_ms: 0.346792
+  type: 'test'
+  ...
+# Subtest: README JavaScript integrations execute against the public exports
+ok 17 - README JavaScript integrations execute against the public exports
+  ---
+  duration_ms: 532.344292
+  type: 'test'
+  ...
+# Subtest: multiple international upstream examples and extensions
+ok 18 - multiple international upstream examples and extensions
+  ---
+  duration_ms: 11.488958
+  type: 'test'
+  ...
+# Subtest: Unicode normalization keeps UTF-16 original offsets, including astral text
+ok 19 - Unicode normalization keeps UTF-16 original offsets, including astral text
+  ---
+  duration_ms: 0.633291
+  type: 'test'
+  ...
+# Subtest: national extraction requires explicit country context
+ok 20 - national extraction requires explicit country context
+  ---
+  duration_ms: 0.197833
+  type: 'test'
+  ...
+# Subtest: controlled Unicode dashes and spacing preserve the raw candidate
+ok 21 - controlled Unicode dashes and spacing preserve the raw candidate
+  ---
+  duration_ms: 0.122125
+  type: 'test'
+  ...
+# Subtest: surrounding prose parentheses are excluded without losing phone parentheses
+ok 22 - surrounding prose parentheses are excluded without losing phone parentheses
+  ---
+  duration_ms: 0.17075
+  type: 'test'
+  ...
+# Subtest: multiline text never combines separate numeric lines
+ok 23 - multiline text never combines separate numeric lines
+  ---
+  duration_ms: 0.147416
+  type: 'test'
+  ...
+# Subtest: date-shaped national identifiers are excluded with an explicit opt-out
+ok 24 - date-shaped national identifiers are excluded with an explicit opt-out
+  ---
+  duration_ms: 0.113625
+  type: 'test'
+  ...
+# Subtest: a double plus is not silently accepted as a valid embedded number
+ok 25 - a double plus is not silently accepted as a valid embedded number
+  ---
+  duration_ms: 0.054791
+  type: 'test'
+  ...
+# Subtest: adjacent identifier characters are conservative by default and opt-in loose
+ok 26 - adjacent identifier characters are conservative by default and opt-in loose
+  ---
+  duration_ms: 0.115334
+  type: 'test'
+  ...
+# Subtest: diagnostic mode reports invalid length and malformed candidates
+ok 27 - diagnostic mode reports invalid length and malformed candidates
+  ---
+  duration_ms: 0.206042
+  type: 'test'
+  ...
+# Subtest: iterator supports early stopping, cancellation and candidate budgets
+ok 28 - iterator supports early stopping, cancellation and candidate budgets
+  ---
+  duration_ms: 0.381166
+  type: 'test'
+  ...
+# Subtest: oversized numeric candidates are rejected as a single bounded candidate
+ok 29 - oversized numeric candidates are rejected as a single bounded candidate
+  ---
+  duration_ms: 0.096667
+  type: 'test'
+  ...
+# Subtest: repeated calls and iterators have no regex state leakage
+ok 30 - repeated calls and iterators have no regex state leakage
+  ---
+  duration_ms: 0.990417
+  type: 'test'
+  ...
+# Subtest: source type and configuration failures are programmer errors
+ok 31 - source type and configuration failures are programmer errors
+  ---
+  duration_ms: 0.09875
+  type: 'test'
+  ...
+# Subtest: pasted upstream example is complete and retains normalized digits
+ok 32 - pasted upstream example is complete and retains normalized digits
+  ---
+  duration_ms: 6.254417
+  type: 'test'
+  ...
+# Subtest: every prefix of an international example preserves entered digits
+ok 33 - every prefix of an international example preserves entered digits
+  ---
+  duration_ms: 2.52125
+  type: 'test'
+  ...
+# Subtest: backspace after generated brackets deletes the preceding digit
+ok 34 - backspace after generated brackets deletes the preceding digit
+  ---
+  duration_ms: 2.335208
+  type: 'test'
+  ...
+# Subtest: backspace immediately after an opening bracket makes progress
+ok 35 - backspace immediately after an opening bracket makes progress
+  ---
+  duration_ms: 0.205542
+  type: 'test'
+  ...
+# Subtest: forward delete at generated separators deletes next digit
+ok 36 - forward delete at generated separators deletes next digit
+  ---
+  duration_ms: 0.130417
+  type: 'test'
+  ...
+# Subtest: middle insertion retains caret near inserted digit
+ok 37 - middle insertion retains caret near inserted digit
+  ---
+  duration_ms: 0.173166
+  type: 'test'
+  ...
+# Subtest: replacing a selected range updates only selected digits
+ok 38 - replacing a selected range updates only selected digits
+  ---
+  duration_ms: 0.100625
+  type: 'test'
+  ...
+# Subtest: country change and format do not inject digits or reset a middle selection
+ok 39 - country change and format do not inject digits or reset a middle selection
+  ---
+  duration_ms: 1.385625
+  type: 'test'
+  ...
+# Subtest: a selected range survives reformatting
+ok 40 - a selected range survives reformatting
+  ---
+  duration_ms: 0.125375
+  type: 'test'
+  ...
+# Subtest: extensions remain separate while editing and can be incomplete
+ok 41 - extensions remain separate while editing and can be incomplete
+  ---
+  duration_ms: 0.271208
+  type: 'test'
+  ...
+# Subtest: IME composition preserves the current display until it ends
+ok 42 - IME composition preserves the current display until it ends
+  ---
+  duration_ms: 3.72325
+  type: 'test'
+  ...
+# Subtest: controlled Unicode digits match the core and unsupported letters are invalid
+ok 43 - controlled Unicode digits match the core and unsupported letters are invalid
+  ---
+  duration_ms: 0.801458
+  type: 'test'
+  ...
+# Subtest: programmer errors remain visible
+ok 44 - programmer errors remain visible
+  ---
+  duration_ms: 0.278917
+  type: 'test'
+  ...
+# Subtest: all 1,140 upstream examples parse and validate, or explicitly report shared-plan ambiguity
+ok 45 - all 1,140 upstream examples parse and validate, or explicitly report shared-plan ambiguity
+  ---
+  duration_ms: 123.99875
+  type: 'test'
+  ...
+# Subtest: all upstream examples recover from national and international display formatting
+ok 46 - all upstream examples recover from national and international display formatting
+  ---
+  duration_ms: 40.120166
+  type: 'test'
+  ...
+# Subtest: national context resolves every upstream example, including shared service ranges
+ok 47 - national context resolves every upstream example, including shared service ranges
+  ---
+  duration_ms: 19.105417
+  type: 'test'
+  ...
+# Subtest: documented prefix transformations roundtrip without guessing digits
+ok 48 - documented prefix transformations roundtrip without guessing digits
+  ---
+  duration_ms: 0.359
+  type: 'test'
+  ...
+# Subtest: partial shared-code parsers identify unloaded geographic peers and retain shared ambiguity
+ok 49 - partial shared-code parsers identify unloaded geographic peers and retain shared ambiguity
+  ---
+  duration_ms: 0.644292
+  type: 'test'
+  ...
+# Subtest: all supported upstream territories and nongeographic plans are included
+ok 50 - all supported upstream territories and nongeographic plans are included
+  ---
+  duration_ms: 0.961875
+  type: 'test'
+  ...
+# Subtest: source snapshot is pinned by checksum and reproduces all runtime data
+ok 51 - source snapshot is pinned by checksum and reproduces all runtime data
+  ---
+  duration_ms: 98.722292
+  type: 'test'
+  ...
+# Subtest: every type example matches both type and general rules with a possible length
+ok 52 - every type example matches both type and general rules with a possible length
+  ---
+  duration_ms: 20.262625
+  type: 'test'
+  ...
+# Subtest: partial country modules contain all peers for shared calling codes
+ok 53 - partial country modules contain all peers for shared calling codes
+  ---
+  duration_ms: 2.547042
+  type: 'test'
+  ...
+# Subtest: restricted XML reader decodes attributes and rejects malformed elements
+ok 54 - restricted XML reader decodes attributes and rejects malformed elements
+  ---
+  duration_ms: 0.432292
+  type: 'test'
+  ...
+# Subtest: pretty-printed XML regex attributes are normalized before runtime compilation
+ok 55 - pretty-printed XML regex attributes are normalized before runtime compilation
+  ---
+  duration_ms: 0.781042
+  type: 'test'
+  ...
+# Subtest: a universal E.164 length failure remains invalid when the country is unavailable or ambiguous
+ok 56 - a universal E.164 length failure remains invalid when the country is unavailable or ambiguous
+  ---
+  duration_ms: 2.293292
+  type: 'test'
+  ...
+# Subtest: a complete general pattern can prove invalidity even without type rules
+ok 57 - a complete general pattern can prove invalidity even without type rules
+  ---
+  duration_ms: 0.74275
+  type: 'test'
+  ...
+# Subtest: complete shared country rules can prove a common pattern failure
+ok 58 - complete shared country rules can prove a common pattern failure
+  ---
+  duration_ms: 1.450916
+  type: 'test'
+  ...
+# Subtest: a country policy excludes every ambiguous candidate without inventing an identity
+ok 59 - a country policy excludes every ambiguous candidate without inventing an identity
+  ---
+  duration_ms: 0.117333
+  type: 'test'
+  ...
+# Subtest: malformed metadata throws at construction instead of invalidating ordinary user input
+ok 60 - malformed metadata throws at construction instead of invalidating ordinary user input
+  ---
+  duration_ms: 0.422166
+  type: 'test'
+  ...
+# Subtest: phone-context needs an explicitly configured interpretation, never an inferred prefix
+ok 61 - phone-context needs an explicitly configured interpretation, never an inferred prefix
+  ---
+  duration_ms: 0.593834
+  type: 'test'
+  ...
+# Subtest: explicit context mapping is isolated, immutable and repeatable
+ok 62 - explicit context mapping is isolated, immutable and repeatable
+  ---
+  duration_ms: 2.021625
+  type: 'test'
+  ...
+# Subtest: malformed URI contexts and global subscribers with context are invalid regardless of support
+ok 63 - malformed URI contexts and global subscribers with context are invalid regardless of support
+  ---
+  duration_ms: 0.114583
+  type: 'test'
+  ...
+# Subtest: validation preserves parsed source normalization as well as original input
+ok 64 - validation preserves parsed source normalization as well as original input
+  ---
+  duration_ms: 0.726375
+  type: 'test'
+  ...
+# Subtest: certain canonical and empty country-policy failures do not depend on loaded metadata
+ok 65 - certain canonical and empty country-policy failures do not depend on loaded metadata
+  ---
+  duration_ms: 0.124917
+  type: 'test'
+  ...
+# Subtest: unmapped context names never read inherited object properties
+ok 66 - unmapped context names never read inherited object properties
+  ---
+  duration_ms: 0.33275
+  type: 'test'
+  ...
+1..66
+# tests 66
+# suites 0
+# pass 66
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 644.165708

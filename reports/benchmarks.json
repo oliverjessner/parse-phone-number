@@ -1,0 +1,376 @@
+{
+  "generatedAt": "2026-11-26T11:14:17.952Z",
+  "node": "v26.13.1",
+  "v8": "14.6.202.34-node.40",
+  "sourceHashes": {
+    "src/index.js": "c0883f6db9612bb39ea31eb87e291bc8bc06279393eff3371f405b57c8a52af3",
+    "src/normalize.js": "bf44e105971a27eb375c3e9e9a5fca6185966bfafb3969032c9a1a3c7ff3904f",
+    "src/input.js": "2ffe686adb9b2e85a8cb050f1934c04a2edede0ddeaeba4c78b3b8ca2b37e952",
+    "src/extract.js": "79f82083e33b4daefb63a12633cc2dc0bfbc83f5fb6db540d09afe5680a014f7"
+  },
+  "metadata": [
+    {
+      "source": "Google libphonenumber",
+      "version": "v9.0.44",
+      "commit": "2a2aee91ebd03897a1d3894692b3e553bff35944",
+      "sourceDate": "2026-11-18T10:18:32Z",
+      "generatedAt": "2026-11-26T11:08:00.702Z",
+      "schemaVersion": 1,
+      "checksum": "92ad96b290d62b0d391d49fc41f7c7b98d2bcb256f1ad4b555c5c32aef7c9e2d"
+    }
+  ],
+  "hardware": {
+    "os": "darwin",
+    "release": "27.2.0",
+    "arch": "arm64",
+    "cpu": "Apple M2 Pro",
+    "logicalCpus": 10,
+    "totalMemoryBytes": 34359738368
+  },
+  "method": {
+    "warmupPerScenario": 1000,
+    "iterationsPerRepeat": 5000,
+    "repeats": 5,
+    "statistic": "median of elapsed repeat times",
+    "caches": "No memoized parse results; repeated input scenario reported separately."
+  },
+  "dataset": [
+    {
+      "input": "+541123456789",
+      "country": "AR",
+      "type": "fixedLine"
+    },
+    {
+      "input": "+5491123456789",
+      "country": "AR",
+      "type": "mobile"
+    },
+    {
+      "input": "+548001234567",
+      "country": "AR",
+      "type": "tollFree"
+    },
+    {
+      "input": "+431234567890",
+      "country": "AT",
+      "type": "fixedLine"
+    },
+    {
+      "input": "+43664123456",
+      "country": "AT",
+      "type": "mobile"
+    },
+    {
+      "input": "+43800123456",
+      "country": "AT",
+      "type": "tollFree"
+    },
+    {
+      "input": "+61212345678",
+      "country": "AU",
+      "type": "fixedLine"
+    },
+    {
+      "input": "+611631234",
+      "country": "AU",
+      "type": "pager"
+    },
+    {
+      "input": "+551123456789",
+      "country": "BR",
+      "type": "fixedLine"
+    },
+    {
+      "input": "+5511961234567",
+      "country": "BR",
+      "type": "mobile"
+    },
+    {
+      "input": "+55800123456",
+      "country": "BR",
+      "type": "tollFree"
+    },
+    {
+      "input": "+15062345678",
+      "country": "CA",
+      "type": "fixedLine"
+    },
+    {
+      "input": "+15062345678",
+      "country": "CA",
+      "type": "mobile"
+    },
+    {
+      "input": "+16002012345",
+      "country": "CA",
+      "type": "voip"
+    },
+    {
+      "input": "+41212345678",
+      "country": "CH",
+      "type": "fixedLine"
+    },
+    {
+      "input": "+41781234567",
+      "country": "CH",
+      "type": "mobile"
+    },
+    {
+      "input": "+41740123456",
+      "country": "CH",
+      "type": "pager"
+    },
+    {
+      "input": "+4930123456",
+      "country": "DE",
+      "type": "fixedLine"
+    },
+    {
+      "input": "+4915123456789",
+      "country": "DE",
+      "type": "mobile"
+    },
+    {
+      "input": "+4916412345",
+      "country": "DE",
+      "type": "pager"
+    },
+    {
+      "input": "+33123456789",
+      "country": "FR",
+      "type": "fixedLine"
+    },
+    {
+      "input": "+33612345678",
+      "country": "FR",
+      "type": "mobile"
+    },
+    {
+      "input": "+33801234567",
+      "country": "FR",
+      "type": "tollFree"
+    },
+    {
+      "input": "+441212345678",
+      "country": "GB",
+      "type": "fixedLine"
+    },
+    {
+      "input": "+447400123456",
+      "country": "GB",
+      "type": "mobile"
+    },
+    {
+      "input": "+917410410123",
+      "country": "IN",
+      "type": "fixedLine"
+    },
+    {
+      "input": "+918123456789",
+      "country": "IN",
+      "type": "mobile"
+    },
+    {
+      "input": "+911800123456",
+      "country": "IN",
+      "type": "tollFree"
+    },
+    {
+      "input": "+390212345678",
+      "country": "IT",
+      "type": "fixedLine"
+    },
+    {
+      "input": "+393123456789",
+      "country": "IT",
+      "type": "mobile"
+    },
+    {
+      "input": "+39800123456",
+      "country": "IT",
+      "type": "tollFree"
+    },
+    {
+      "input": "+81312345678",
+      "country": "JP",
+      "type": "fixedLine"
+    },
+    {
+      "input": "+819012345678",
+      "country": "JP",
+      "type": "mobile"
+    },
+    {
+      "input": "+812012345678",
+      "country": "JP",
+      "type": "pager"
+    },
+    {
+      "input": "+522001234567",
+      "country": "MX",
+      "type": "fixedLine"
+    },
+    {
+      "input": "+522221234567",
+      "country": "MX",
+      "type": "mobile"
+    },
+    {
+      "input": "+528001234567",
+      "country": "MX",
+      "type": "tollFree"
+    },
+    {
+      "input": "+6432345678",
+      "country": "NZ",
+      "type": "fixedLine"
+    },
+    {
+      "input": "+64211234567",
+      "country": "NZ",
+      "type": "mobile"
+    },
+    {
+      "input": "+64800123456",
+      "country": "NZ",
+      "type": "tollFree"
+    },
+    {
+      "input": "+12015550123",
+      "country": "US",
+      "type": "fixedLine"
+    },
+    {
+      "input": "+12015550123",
+      "country": "US",
+      "type": "mobile"
+    },
+    {
+      "input": "+15002345678",
+      "country": "US",
+      "type": "personalNumber"
+    },
+    {
+      "input": "+27101234567",
+      "country": "ZA",
+      "type": "fixedLine"
+    },
+    {
+      "input": "+27711234567",
+      "country": "ZA",
+      "type": "mobile"
+    },
+    {
+      "input": "+27801234567",
+      "country": "ZA",
+      "type": "tollFree"
+    }
+  ],
+  "extractionTexts": [
+    "Published example 0: +541123456789; other example: +5491123456789. Reference ID: ABC-123456.",
+    "Published example 1: +548001234567; other example: +431234567890. Reference ID: ABC-123456.",
+    "Published example 2: +43664123456; other example: +43800123456. Reference ID: ABC-123456.",
+    "Published example 3: +61212345678; other example: +611631234. Reference ID: ABC-123456.",
+    "Published example 4: +551123456789; other example: +5511961234567. Reference ID: ABC-123456.",
+    "Published example 5: +55800123456; other example: +15062345678. Reference ID: ABC-123456."
+  ],
+  "results": {
+    "parseInternational": {
+      "milliseconds": [
+        17.329207999999994,
+        16.752291999999997,
+        15.541499999999985,
+        21.648750000000007,
+        17.211291999999986
+      ],
+      "medianMilliseconds": 17.211291999999986,
+      "operationsPerSecond": 290506.9532258243,
+      "microsecondsPerOperation": 3.4422583999999974
+    },
+    "parseNational": {
+      "milliseconds": [
+        13.944708999999989,
+        13.826208000000008,
+        12.730459000000025,
+        13.39708299999998,
+        11.832791999999984
+      ],
+      "medianMilliseconds": 13.39708299999998,
+      "operationsPerSecond": 373215.572374972,
+      "microsecondsPerOperation": 2.679416599999996
+    },
+    "validateStrict": {
+      "milliseconds": [
+        23.561916999999994,
+        22.456417000000044,
+        23.48004199999997,
+        23.721249999999998,
+        45.004542000000015
+      ],
+      "medianMilliseconds": 23.561916999999994,
+      "operationsPerSecond": 212206.84208335006,
+      "microsecondsPerOperation": 4.7123833999999984
+    },
+    "validatePossible": {
+      "milliseconds": [
+        15.729542000000038,
+        15.136416999999994,
+        15.459582999999952,
+        14.840292000000034,
+        15.284417000000019
+      ],
+      "medianMilliseconds": 15.284417000000019,
+      "operationsPerSecond": 327130.567034385,
+      "microsecondsPerOperation": 3.056883400000004
+    },
+    "formatInternational": {
+      "milliseconds": [
+        22.63137499999999,
+        21.711834000000067,
+        22.169083,
+        22.08691699999997,
+        21.533999999999992
+      ],
+      "medianMilliseconds": 22.08691699999997,
+      "operationsPerSecond": 226378.3578305658,
+      "microsecondsPerOperation": 4.417383399999994
+    },
+    "extractTwoNumbers": {
+      "milliseconds": [
+        92.49124999999992,
+        78.93120800000008,
+        70.16587500000003,
+        69.65804100000003,
+        69.32458299999996
+      ],
+      "medianMilliseconds": 70.16587500000003,
+      "operationsPerSecond": 71259.71136253909,
+      "microsecondsPerOperation": 14.033175000000005
+    },
+    "repeatedParse": {
+      "milliseconds": [
+        10.983875000000012,
+        10.914625000000001,
+        11.406292000000121,
+        10.842041999999992,
+        10.842457999999851
+      ],
+      "medianMilliseconds": 10.914625000000001,
+      "operationsPerSecond": 458100.94254268927,
+      "microsecondsPerOperation": 2.182925
+    },
+    "inputPaste": {
+      "milliseconds": [
+        58.018125000000055,
+        57.75483300000019,
+        59.69520800000009,
+        56.285041999999976,
+        55.562000000000126
+      ],
+      "medianMilliseconds": 57.75483300000019,
+      "operationsPerSecond": 86572.84144514769,
+      "microsecondsPerOperation": 11.550966600000038
+    }
+  },
+  "checksum": 980090
+}

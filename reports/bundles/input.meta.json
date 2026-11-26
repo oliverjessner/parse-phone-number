@@ -1,0 +1,53 @@
+{
+  "inputs": {
+    "src/normalize.js": {
+      "bytes": 694,
+      "imports": [],
+      "format": "esm"
+    },
+    "src/input.js": {
+      "bytes": 11582,
+      "imports": [
+        {
+          "path": "src/normalize.js",
+          "kind": "import-statement",
+          "original": "./normalize.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "input-entry.js": {
+      "bytes": 31,
+      "imports": [
+        {
+          "path": "src/input.js",
+          "kind": "import-statement",
+          "original": "./src/input.js"
+        }
+      ],
+      "format": "esm"
+    }
+  },
+  "outputs": {
+    "stdin.js": {
+      "imports": [],
+      "exports": [
+        "createPhoneInput",
+        "editPhoneInput"
+      ],
+      "entryPoint": "input-entry.js",
+      "inputs": {
+        "src/normalize.js": {
+          "bytesInOutput": 186
+        },
+        "src/input.js": {
+          "bytesInOutput": 5533
+        },
+        "input-entry.js": {
+          "bytesInOutput": 0
+        }
+      },
+      "bytes": 5770
+    }
+  }
+}

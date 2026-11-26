@@ -1,0 +1,66 @@
+{
+  "inputs": {
+    "data/calling-codes.js": {
+      "bytes": 1412,
+      "imports": [],
+      "format": "esm"
+    },
+    "src/normalize.js": {
+      "bytes": 694,
+      "imports": [],
+      "format": "esm"
+    },
+    "src/index.js": {
+      "bytes": 24672,
+      "imports": [
+        {
+          "path": "data/calling-codes.js",
+          "kind": "import-statement",
+          "original": "../data/calling-codes.js"
+        },
+        {
+          "path": "src/normalize.js",
+          "kind": "import-statement",
+          "original": "./normalize.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "core-entry.js": {
+      "bytes": 66,
+      "imports": [
+        {
+          "path": "src/index.js",
+          "kind": "import-statement",
+          "original": "./src/index.js"
+        }
+      ],
+      "format": "esm"
+    }
+  },
+  "outputs": {
+    "stdin.js": {
+      "imports": [],
+      "exports": [
+        "PhoneParseError",
+        "createPhoneParser"
+      ],
+      "entryPoint": "core-entry.js",
+      "inputs": {
+        "data/calling-codes.js": {
+          "bytesInOutput": 1265
+        },
+        "src/normalize.js": {
+          "bytesInOutput": 308
+        },
+        "src/index.js": {
+          "bytesInOutput": 14583
+        },
+        "core-entry.js": {
+          "bytesInOutput": 0
+        }
+      },
+      "bytes": 16209
+    }
+  }
+}

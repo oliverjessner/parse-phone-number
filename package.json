@@ -1,15 +1,11 @@
 {
-    "name": "template",
-    "version": "0.0.1",
-    "description": "personal template repo",
+    "name": "parse-phone-number",
+    "version": "0.1.0",
+    "description": "Offline phone parsing, explicit validation and composable country metadata. Native ESM, zero runtime dependencies.",
     "license": "MIT",
-    "bin": {
-        "template": "bin/cli.js",
-        "template-mcp": "bin/mcp.js"
-    },
-    "homepage": "https://github.com/oliverjessner/fetchary#readme",
+    "homepage": "https://github.com/oliverjessner/parse-phone-number#readme",
     "bugs": {
-        "url": "https://github.com/oliverjessner/fetchary/issues"
+        "url": "https://github.com/oliverjessner/parse-phone-number/issues"
     },
     "author": {
         "name": "oliverjessner",
@@ -17,11 +13,79 @@
     },
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/oliverjessner/fetchary.git"
+        "url": "git+https://github.com/oliverjessner/parse-phone-number.git"
     },
-    "type": "commonjs",
-    "main": "index.js",
+    "type": "module",
+    "engines": {
+        "node": ">=26.0.0"
+    },
+    "sideEffects": false,
+    "main": "./src/index.js",
+    "types": "./src/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./src/index.d.ts",
+            "import": "./src/index.js"
+        },
+        "./all": {
+            "types": "./src/all.d.ts",
+            "import": "./src/all.js"
+        },
+        "./input": {
+            "types": "./src/input.d.ts",
+            "import": "./src/input.js"
+        },
+        "./extract": {
+            "types": "./src/extract.d.ts",
+            "import": "./src/extract.js"
+        },
+        "./countries/*": {
+            "types": "./countries/*.d.ts",
+            "import": "./countries/*.js"
+        },
+        "./package.json": "./package.json"
+    },
+    "files": [
+        "src",
+        "countries",
+        "data",
+        "examples",
+        "playground",
+        "LICENSE",
+        "THIRD_PARTY_NOTICES.md",
+        "metadata/upstream/LICENSE",
+        "metadata/source.json",
+        "metadata/manifest.json",
+        "docs/library.md",
+        "docs/metadata.md",
+        "docs/input-extraction.md",
+        "docs/compatibility.md",
+        "docs/measurements.md",
+        "docs/changelog.md",
+        "README.md"
+    ],
     "scripts": {
-        "test": "echo \"Error: no test specified\" && exit 1"
-    }
+        "test": "node --test tests/*.test.js",
+        "metadata:generate": "node scripts/metadata-generate.js",
+        "metadata:check": "node scripts/metadata-generate.js --check",
+        "metadata:update": "node scripts/metadata-update.js",
+        "package:verify": "node scripts/verify-package.js",
+        "benchmark": "node scripts/benchmark.js",
+        "measure": "node scripts/measure-bundles.js",
+        "browser:check": "node scripts/check-browser.js",
+        "playground": "node scripts/serve-playground.js"
+    },
+    "devDependencies": {
+        "esbuild": "0.27.0",
+        "playwright": "1.65.1",
+        "typescript": "5.9.3"
+    },
+    "keywords": [
+        "phone",
+        "telephone",
+        "e164",
+        "validation",
+        "esm",
+        "offline"
+    ]
 }

@@ -1,0 +1,53 @@
+{
+  "inputs": {
+    "src/normalize.js": {
+      "bytes": 694,
+      "imports": [],
+      "format": "esm"
+    },
+    "src/extract.js": {
+      "bytes": 5992,
+      "imports": [
+        {
+          "path": "src/normalize.js",
+          "kind": "import-statement",
+          "original": "./normalize.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "extract-entry.js": {
+      "bytes": 33,
+      "imports": [
+        {
+          "path": "src/extract.js",
+          "kind": "import-statement",
+          "original": "./src/extract.js"
+        }
+      ],
+      "format": "esm"
+    }
+  },
+  "outputs": {
+    "stdin.js": {
+      "imports": [],
+      "exports": [
+        "extractPhoneNumbers",
+        "iteratePhoneNumbers"
+      ],
+      "entryPoint": "extract-entry.js",
+      "inputs": {
+        "src/normalize.js": {
+          "bytesInOutput": 186
+        },
+        "src/extract.js": {
+          "bytesInOutput": 2959
+        },
+        "extract-entry.js": {
+          "bytesInOutput": 0
+        }
+      },
+      "bytes": 3204
+    }
+  }
+}

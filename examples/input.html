@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="data:,"><title>Phone input example</title><style>body{font:16px/1.6 system-ui;max-width:640px;margin:64px auto;padding:0 24px;color:#193b29}label{display:block;margin:16px 0 6px}input,select{font:inherit;padding:10px;border:1px solid #aab9ac;border-radius:5px;width:100%}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;padding:16px;background:#f0f4ee}a{color:inherit}</style></head>
+<body><h1>Framework-free phone input</h1><p>Formatting preserves the selection. IME composition uses the browser's native editing until composition ends.</p><label for="country">Country context</label><select id="country"><option value="AT">Austria</option><option value="DE">Germany</option><option value="CH">Switzerland</option></select><label for="phone">Phone number</label><input id="phone" type="tel" maxlength="1024" autocomplete="tel"><pre id="result" aria-live="polite"></pre><p><a href="../playground/index.html">Back to the playground</a></p><script type="module" src="./input.js"></script></body>
+</html>

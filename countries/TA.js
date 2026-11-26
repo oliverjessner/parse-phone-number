@@ -1,0 +1,4 @@
+// Generated from Google libphonenumber metadata. Apache-2.0; see THIRD_PARTY_NOTICES.md.
+// Run npm run metadata:generate; do not edit.
+import provenance from '../data/provenance.js';
+export default {"id":"TA","country":"TA","callingCode":"290","internationalPrefix":"00","leadingDigits":"8","mainCountryForCode":false,"general":{"pattern":"8\\d{3}","possibleLengths":[4],"localOnlyLengths":[]},"types":{"fixedLine":{"pattern":"8\\d{3}","possibleLengths":[4],"localOnlyLengths":[],"example":"8999"}},"formats":[],"coverage":{"validation":"full","types":"full"},"callingCodeRegions":[{"id":"SH","country":"SH","leadingDigits":"[2569]","generalPattern":"(?:[2569]\\d|8)\\d{3}","typesPattern":"(?:2(?:[0-57-9]\\d|6[4-9])\\d\\d)|(?:[569]\\d{4})|(?:262\\d\\d)","possibleLengths":[4,5],"mainCountryForCode":true},{"id":"TA","country":"TA","leadingDigits":"8","generalPattern":"8\\d{3}","typesPattern":"(?:8\\d{3})","possibleLengths":[4],"mainCountryForCode":false}],provenance};

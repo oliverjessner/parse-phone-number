@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-11-26T11:18:36.743Z",
+  "node": "v26.13.1",
+  "npm": "11.20.0",
+  "name": "parse-phone-number",
+  "version": "0.1.0",
+  "filename": "parse-phone-number-0.1.0.tgz",
+  "tarballBytes": 174871,
+  "unpackedBytes": 1247067,
+  "entryCount": 538,
+  "sha256": "2891250a26083d4b536f0d4a40876e50d8b06ffc2e2eb9faf9757d762748e259",
+  "checks": {
+    "cleanInstall": "passed",
+    "publicExports": "passed",
+    "typeDeclarations": "passed",
+    "internalDocumentationLinks": "passed",
+    "internalLinkCount": 14,
+    "runtimeDependencies": "none",
+    "installScripts": "none"
+  },
+  "consumer": {
+    "example": "+431234567890",
+    "countrySubpaths": 254,
+    "exports": [
+      "root",
+      "all",
+      "input",
+      "extract",
+      "countries/*"
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "generatedAt": "2026-11-26T11:14:07.198Z",
+  "node": "v26.13.1",
+  "mode": "Native browser ESM, no bundler or polyfills",
+  "results": {
+    "chromium": {
+      "status": "passed",
+      "version": "159.0.8154.6",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36",
+      "mapGetOrInsertComputed": "function",
+      "parse": true,
+      "strict": "valid",
+      "allAgreement": true,
+      "italyLeadingZero": true,
+      "originalPositions": true,
+      "edited": true,
+      "format": "+431234567890",
+      "input": "+431234567890",
+      "mobile": {
+        "width": 375,
+        "scrollWidth": 375
+      },
+      "copyReproduction": "passed",
+      "liveInput": {
+        "value": "0664 123456",
+        "caretAfterBackspace": 9
+      },
+      "pageErrors": [],
+      "externalRequests": []
+    },
+    "firefox": {
+      "status": "passed",
+      "version": "159.0",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:159.0) Gecko/20100101 Firefox/159.0",
+      "mapGetOrInsertComputed": "function",
+      "parse": true,
+      "strict": "valid",
+      "allAgreement": true,
+      "italyLeadingZero": true,
+      "originalPositions": true,
+      "edited": true,
+      "format": "+431234567890",
+      "input": "+431234567890",
+      "mobile": {
+        "width": 375,
+        "scrollWidth": 375
+      },
+      "copyReproduction": "passed",
+      "liveInput": {
+        "value": "0664 123456",
+        "caretAfterBackspace": 9
+      },
+      "pageErrors": [],
+      "externalRequests": []
+    },
+    "webkit": {
+      "status": "passed",
+      "version": "27.2",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+      "mapGetOrInsertComputed": "function",
+      "parse": true,
+      "strict": "valid",
+      "allAgreement": true,
+      "italyLeadingZero": true,
+      "originalPositions": true,
+      "edited": true,
+      "format": "+431234567890",
+      "input": "+431234567890",
+      "mobile": {
+        "width": 375,
+        "scrollWidth": 375
+      },
+      "copyReproduction": "passed",
+      "liveInput": {
+        "value": "0664 123456",
+        "caretAfterBackspace": 9
+      },
+      "pageErrors": [],
+      "externalRequests": []
+    }
+  }
+}

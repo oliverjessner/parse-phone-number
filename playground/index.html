@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>parse-phone-number · Playground</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <main>
+    <header><a class="wordmark" href="./index.html">parse-phone-number<span> / playground</span></a><span class="offline">Local processing</span></header>
+    <section class="intro"><p class="eyebrow">Understand every number</p><h1>One input.<br>A clear answer.</h1><p>Explore parsing, numbering plan checks and formatting.<br>Your input stays in this browser.</p></section>
+    <section class="workspace" aria-label="Phone number explorer">
+      <div class="input-panel">
+        <div class="section-label"><span>01 / Your input</span><span id="input-state">—</span></div>
+        <label for="phone">Phone number</label>
+        <input id="phone" type="tel" maxlength="1024" autocomplete="off" spellcheck="false" aria-describedby="phone-hint" placeholder="+43 …">
+        <p id="phone-hint" class="hint">Use an international prefix, or select a country for national input.</p>
+        <div class="controls"><div><label for="country">Country context</label><select id="country"><option value="">International only</option><option value="AT" selected>Austria · AT</option><option value="DE">Germany · DE</option><option value="CH">Switzerland · CH</option><option value="IT">Italy · IT</option><option value="FR">France · FR</option><option value="US">United States · US</option><option value="GB">United Kingdom · GB</option></select></div><div><label for="profile">Validation profile</label><select id="profile"><option value="strict">Strict numbering plan</option><option value="possible">Possible length</option></select></div></div>
+        <label class="checkbox"><input id="format-input" type="checkbox"> Format while editing</label>
+        <div class="examples"><span>Upstream examples</span><button type="button" data-example="AT">Austria</button><button type="button" data-example="IT">Italy</button><button type="button" data-example="US">US</button><button type="button" data-example="001-800">Global toll-free</button></div>
+        <div class="section-label second"><span>02 / Interpretation</span><span id="overall" class="badge">—</span></div>
+        <dl class="formats"><div><dt>E.164</dt><dd id="e164">—</dd></div><div><dt>National</dt><dd id="national">—</dd></div><div><dt>International</dt><dd id="international">—</dd></div><div><dt>tel: URI</dt><dd id="tel">—</dd></div><div><dt>Country / type</dt><dd id="identity">—</dd></div></dl>
+        <button id="copy" class="copy" type="button">Copy reproduction</button><span id="copy-status" role="status"></span>
+      </div>
+      <div class="results-panel"><div class="section-label"><span>03 / Evidence</span><span id="profile-label">strict</span></div><div id="checks" class="checks" aria-live="polite"></div><details open><summary>Diagnostics and normalization</summary><pre id="diagnostics"></pre></details><details><summary>Parsed result</summary><pre id="parsed"></pre></details><details><summary>Loaded metadata</summary><pre id="metadata"></pre></details><p class="note">A valid numbering plan does not establish that a number is assigned or reachable.</p></div>
+    </section>
+    <section class="extraction"><div class="section-label"><span>04 / Find numbers in text</span><span>UTF-16 source positions</span></div><label for="text">Text to inspect</label><textarea id="text" rows="3" maxlength="100000" spellcheck="false"></textarea><div id="matches" aria-live="polite"></div></section>
+    <footer>Native ES modules · Offline metadata · No runtime dependencies <a href="../examples/input.html">Open the minimal input example ↗</a></footer>
+  </main>
+</body>
+</html>

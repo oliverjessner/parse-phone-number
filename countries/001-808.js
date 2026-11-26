@@ -1,0 +1,4 @@
+// Generated from Google libphonenumber metadata. Apache-2.0; see THIRD_PARTY_NOTICES.md.
+// Run npm run metadata:generate; do not edit.
+import provenance from '../data/provenance.js';
+export default {"id":"001-808","callingCode":"808","mainCountryForCode":false,"general":{"pattern":"[1-9]\\d{7}","possibleLengths":[8],"localOnlyLengths":[]},"types":{"sharedCost":{"pattern":"[1-9]\\d{7}","possibleLengths":[8],"localOnlyLengths":[],"example":"12345678"}},"formats":[{"pattern":"(\\d{4})(\\d{4})","leadingDigits":["[1-9]"],"format":"$1 $2","nationalPrefixOptionalWhenFormatting":false}],"coverage":{"validation":"full","types":"full"},"callingCodeRegions":[{"id":"001-808","generalPattern":"[1-9]\\d{7}","typesPattern":"(?:[1-9]\\d{7})","possibleLengths":[8],"mainCountryForCode":false}],provenance};

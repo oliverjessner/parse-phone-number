@@ -1,0 +1,4939 @@
+{
+  "inputs": {
+    "data/provenance.js": {
+      "bytes": 448,
+      "imports": [],
+      "format": "esm"
+    },
+    "countries/001-800.js": {
+      "bytes": 838,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/001-808.js": {
+      "bytes": 802,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/001-870.js": {
+      "bytes": 1000,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/001-878.js": {
+      "bytes": 802,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/001-881.js": {
+      "bytes": 988,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/001-882.js": {
+      "bytes": 2577,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/001-883.js": {
+      "bytes": 1658,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/001-888.js": {
+      "bytes": 789,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/001-979.js": {
+      "bytes": 819,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/AC.js": {
+      "bytes": 1013,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/AD.js": {
+      "bytes": 1581,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/AE.js": {
+      "bytes": 2158,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/AF.js": {
+      "bytes": 1269,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/AG.js": {
+      "bytes": 20199,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/AI.js": {
+      "bytes": 20092,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/AL.js": {
+      "bytes": 2541,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/AM.js": {
+      "bytes": 2359,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/AO.js": {
+      "bytes": 1028,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/AR.js": {
+      "bytes": 10883,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/AS.js": {
+      "bytes": 19991,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/AT.js": {
+      "bytes": 4319,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/AU.js": {
+      "bytes": 5912,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/AW.js": {
+      "bytes": 1529,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/AX.js": {
+      "bytes": 3602,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/AZ.js": {
+      "bytes": 2224,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/BA.js": {
+      "bytes": 2507,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/BB.js": {
+      "bytes": 20432,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/BD.js": {
+      "bytes": 4895,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/BE.js": {
+      "bytes": 2462,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/BF.js": {
+      "bytes": 1048,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/BG.js": {
+      "bytes": 3137,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/BH.js": {
+      "bytes": 1748,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/BI.js": {
+      "bytes": 1049,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/BJ.js": {
+      "bytes": 1025,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/BL.js": {
+      "bytes": 2713,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/BM.js": {
+      "bytes": 19969,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/BN.js": {
+      "bytes": 1191,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/BO.js": {
+      "bytes": 2161,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/BQ.js": {
+      "bytes": 1764,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/BR.js": {
+      "bytes": 3400,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/BS.js": {
+      "bytes": 20317,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/BT.js": {
+      "bytes": 1415,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/BW.js": {
+      "bytes": 2266,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/BY.js": {
+      "bytes": 3330,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/BZ.js": {
+      "bytes": 1386,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/CA.js": {
+      "bytes": 20454,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/CC.js": {
+      "bytes": 5412,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/CD.js": {
+      "bytes": 2096,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/CF.js": {
+      "bytes": 1164,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/CG.js": {
+      "bytes": 1391,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/CH.js": {
+      "bytes": 2422,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/CI.js": {
+      "bytes": 1274,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/CK.js": {
+      "bytes": 1000,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/CL.js": {
+      "bytes": 4461,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/CM.js": {
+      "bytes": 1342,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/CN.js": {
+      "bytes": 13276,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/CO.js": {
+      "bytes": 2414,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/CR.js": {
+      "bytes": 1916,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/CU.js": {
+      "bytes": 2047,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/CV.js": {
+      "bytes": 1378,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/CW.js": {
+      "bytes": 1988,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/CX.js": {
+      "bytes": 5430,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/CY.js": {
+      "bytes": 1620,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/CZ.js": {
+      "bytes": 2521,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/DE.js": {
+      "bytes": 7612,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/DJ.js": {
+      "bytes": 1015,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/DK.js": {
+      "bytes": 2050,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/DM.js": {
+      "bytes": 20004,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/DO.js": {
+      "bytes": 20256,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/DZ.js": {
+      "bytes": 2102,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/EC.js": {
+      "bytes": 1977,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/EE.js": {
+      "bytes": 2746,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/EG.js": {
+      "bytes": 2032,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/EH.js": {
+      "bytes": 2398,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/ER.js": {
+      "bytes": 1164,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/ES.js": {
+      "bytes": 2479,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/ET.js": {
+      "bytes": 2264,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/FI.js": {
+      "bytes": 3846,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/FJ.js": {
+      "bytes": 1424,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/FK.js": {
+      "bytes": 840,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/FM.js": {
+      "bytes": 1292,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/FO.js": {
+      "bytes": 1539,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/FR.js": {
+      "bytes": 2531,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/GA.js": {
+      "bytes": 1619,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/GB.js": {
+      "bytes": 8420,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/GD.js": {
+      "bytes": 20070,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/GE.js": {
+      "bytes": 3198,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/GF.js": {
+      "bytes": 1942,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/GG.js": {
+      "bytes": 6830,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/GH.js": {
+      "bytes": 2093,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/GI.js": {
+      "bytes": 1192,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/GL.js": {
+      "bytes": 1278,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/GM.js": {
+      "bytes": 1731,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/GN.js": {
+      "bytes": 1390,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/GP.js": {
+      "bytes": 2737,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/GQ.js": {
+      "bytes": 1494,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/GR.js": {
+      "bytes": 2897,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/GT.js": {
+      "bytes": 1427,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/GU.js": {
+      "bytes": 20354,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/GW.js": {
+      "bytes": 1241,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/GY.js": {
+      "bytes": 1564,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/HK.js": {
+      "bytes": 3953,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/HN.js": {
+      "bytes": 1967,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/HR.js": {
+      "bytes": 2941,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/HT.js": {
+      "bytes": 1321,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/HU.js": {
+      "bytes": 2223,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/ID.js": {
+      "bytes": 4534,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/IE.js": {
+      "bytes": 4115,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/IL.js": {
+      "bytes": 3647,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/IM.js": {
+      "bytes": 6739,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/IN.js": {
+      "bytes": 10074,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/IO.js": {
+      "bytes": 938,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/IQ.js": {
+      "bytes": 1555,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/IR.js": {
+      "bytes": 2717,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/IS.js": {
+      "bytes": 2501,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/IT.js": {
+      "bytes": 5264,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/JE.js": {
+      "bytes": 6962,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/JM.js": {
+      "bytes": 20246,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/JO.js": {
+      "bytes": 3320,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/JP.js": {
+      "bytes": 7562,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/KE.js": {
+      "bytes": 2005,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/KG.js": {
+      "bytes": 2264,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/KH.js": {
+      "bytes": 2070,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/KI.js": {
+      "bytes": 1787,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/KM.js": {
+      "bytes": 1090,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/KN.js": {
+      "bytes": 19984,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/KP.js": {
+      "bytes": 1658,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/KR.js": {
+      "bytes": 4677,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/KW.js": {
+      "bytes": 1974,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/KY.js": {
+      "bytes": 20144,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/KZ.js": {
+      "bytes": 4478,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/LA.js": {
+      "bytes": 1610,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/LB.js": {
+      "bytes": 1757,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/LC.js": {
+      "bytes": 20043,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/LI.js": {
+      "bytes": 2560,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/LK.js": {
+      "bytes": 1580,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/LR.js": {
+      "bytes": 1760,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/LS.js": {
+      "bytes": 1109,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/LT.js": {
+      "bytes": 2373,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/LU.js": {
+      "bytes": 3557,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/LV.js": {
+      "bytes": 1479,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/LY.js": {
+      "bytes": 1472,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/MA.js": {
+      "bytes": 2517,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/MC.js": {
+      "bytes": 1886,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/MD.js": {
+      "bytes": 2115,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/ME.js": {
+      "bytes": 1865,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/MF.js": {
+      "bytes": 2732,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/MG.js": {
+      "bytes": 1369,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/MH.js": {
+      "bytes": 1228,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/MK.js": {
+      "bytes": 2429,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/ML.js": {
+      "bytes": 1588,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/MM.js": {
+      "bytes": 5383,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/MN.js": {
+      "bytes": 2351,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/MO.js": {
+      "bytes": 1466,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/MP.js": {
+      "bytes": 20107,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/MQ.js": {
+      "bytes": 1983,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/MR.js": {
+      "bytes": 1183,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/MS.js": {
+      "bytes": 19951,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/MT.js": {
+      "bytes": 1932,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/MU.js": {
+      "bytes": 2215,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/MV.js": {
+      "bytes": 1707,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/MW.js": {
+      "bytes": 1357,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/MX.js": {
+      "bytes": 3459,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/MY.js": {
+      "bytes": 3861,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/MZ.js": {
+      "bytes": 1294,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/NA.js": {
+      "bytes": 2657,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/NC.js": {
+      "bytes": 1446,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/NE.js": {
+      "bytes": 1559,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/NF.js": {
+      "bytes": 1223,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/NG.js": {
+      "bytes": 2372,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/NI.js": {
+      "bytes": 1270,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/NL.js": {
+      "bytes": 3986,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/NO.js": {
+      "bytes": 2741,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/NP.js": {
+      "bytes": 1978,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/NR.js": {
+      "bytes": 1085,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/NU.js": {
+      "bytes": 1005,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/NZ.js": {
+      "bytes": 3314,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/OM.js": {
+      "bytes": 1636,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/PA.js": {
+      "bytes": 2551,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/PE.js": {
+      "bytes": 2428,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/PF.js": {
+      "bytes": 1738,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/PG.js": {
+      "bytes": 1712,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/PH.js": {
+      "bytes": 2973,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/PK.js": {
+      "bytes": 4369,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/PL.js": {
+      "bytes": 3171,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/PM.js": {
+      "bytes": 1837,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/PR.js": {
+      "bytes": 19886,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/PS.js": {
+      "bytes": 1720,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/PT.js": {
+      "bytes": 2706,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/PW.js": {
+      "bytes": 1252,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/PY.js": {
+      "bytes": 3523,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/QA.js": {
+      "bytes": 1506,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/RE.js": {
+      "bytes": 2303,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/RO.js": {
+      "bytes": 2343,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/RS.js": {
+      "bytes": 2103,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/RU.js": {
+      "bytes": 3962,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/RW.js": {
+      "bytes": 1641,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/SA.js": {
+      "bytes": 2014,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/SB.js": {
+      "bytes": 1414,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/SC.js": {
+      "bytes": 1428,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/SD.js": {
+      "bytes": 1120,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/SE.js": {
+      "bytes": 5791,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/SG.js": {
+      "bytes": 2284,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/SH.js": {
+      "bytes": 1209,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/SI.js": {
+      "bytes": 2385,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/SJ.js": {
+      "bytes": 2710,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/SK.js": {
+      "bytes": 3218,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/SL.js": {
+      "bytes": 1156,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/SM.js": {
+      "bytes": 1625,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/SN.js": {
+      "bytes": 1694,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/SO.js": {
+      "bytes": 2069,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/SR.js": {
+      "bytes": 1680,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/SS.js": {
+      "bytes": 1088,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/ST.js": {
+      "bytes": 1025,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/SV.js": {
+      "bytes": 1729,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/SX.js": {
+      "bytes": 19974,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/SY.js": {
+      "bytes": 1443,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/SZ.js": {
+      "bytes": 1553,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/TA.js": {
+      "bytes": 974,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/TC.js": {
+      "bytes": 20094,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/TD.js": {
+      "bytes": 1141,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/TG.js": {
+      "bytes": 1080,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/TH.js": {
+      "bytes": 2031,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/TJ.js": {
+      "bytes": 1790,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/TK.js": {
+      "bytes": 904,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/TL.js": {
+      "bytes": 1513,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/TM.js": {
+      "bytes": 1677,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/TN.js": {
+      "bytes": 1515,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/TO.js": {
+      "bytes": 1760,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/TR.js": {
+      "bytes": 3141,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/TT.js": {
+      "bytes": 20206,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/TV.js": {
+      "bytes": 1242,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/TW.js": {
+      "bytes": 4224,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/TZ.js": {
+      "bytes": 2160,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/UA.js": {
+      "bytes": 2494,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/UG.js": {
+      "bytes": 2100,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/US.js": {
+      "bytes": 21067,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/UY.js": {
+      "bytes": 2552,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/UZ.js": {
+      "bytes": 3538,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/VA.js": {
+      "bytes": 4785,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/VC.js": {
+      "bytes": 20155,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/VE.js": {
+      "bytes": 1638,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/VG.js": {
+      "bytes": 20031,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/VI.js": {
+      "bytes": 20195,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/VN.js": {
+      "bytes": 3176,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/VU.js": {
+      "bytes": 1509,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/WF.js": {
+      "bytes": 1519,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/WS.js": {
+      "bytes": 1483,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/XK.js": {
+      "bytes": 1962,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/YE.js": {
+      "bytes": 1445,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/YT.js": {
+      "bytes": 2066,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/ZA.js": {
+      "bytes": 3261,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/ZM.js": {
+      "bytes": 1679,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "countries/ZW.js": {
+      "bytes": 2547,
+      "imports": [
+        {
+          "path": "data/provenance.js",
+          "kind": "import-statement",
+          "original": "../data/provenance.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "data/all.js": {
+      "bytes": 11171,
+      "imports": [
+        {
+          "path": "countries/001-800.js",
+          "kind": "import-statement",
+          "original": "../countries/001-800.js"
+        },
+        {
+          "path": "countries/001-808.js",
+          "kind": "import-statement",
+          "original": "../countries/001-808.js"
+        },
+        {
+          "path": "countries/001-870.js",
+          "kind": "import-statement",
+          "original": "../countries/001-870.js"
+        },
+        {
+          "path": "countries/001-878.js",
+          "kind": "import-statement",
+          "original": "../countries/001-878.js"
+        },
+        {
+          "path": "countries/001-881.js",
+          "kind": "import-statement",
+          "original": "../countries/001-881.js"
+        },
+        {
+          "path": "countries/001-882.js",
+          "kind": "import-statement",
+          "original": "../countries/001-882.js"
+        },
+        {
+          "path": "countries/001-883.js",
+          "kind": "import-statement",
+          "original": "../countries/001-883.js"
+        },
+        {
+          "path": "countries/001-888.js",
+          "kind": "import-statement",
+          "original": "../countries/001-888.js"
+        },
+        {
+          "path": "countries/001-979.js",
+          "kind": "import-statement",
+          "original": "../countries/001-979.js"
+        },
+        {
+          "path": "countries/AC.js",
+          "kind": "import-statement",
+          "original": "../countries/AC.js"
+        },
+        {
+          "path": "countries/AD.js",
+          "kind": "import-statement",
+          "original": "../countries/AD.js"
+        },
+        {
+          "path": "countries/AE.js",
+          "kind": "import-statement",
+          "original": "../countries/AE.js"
+        },
+        {
+          "path": "countries/AF.js",
+          "kind": "import-statement",
+          "original": "../countries/AF.js"
+        },
+        {
+          "path": "countries/AG.js",
+          "kind": "import-statement",
+          "original": "../countries/AG.js"
+        },
+        {
+          "path": "countries/AI.js",
+          "kind": "import-statement",
+          "original": "../countries/AI.js"
+        },
+        {
+          "path": "countries/AL.js",
+          "kind": "import-statement",
+          "original": "../countries/AL.js"
+        },
+        {
+          "path": "countries/AM.js",
+          "kind": "import-statement",
+          "original": "../countries/AM.js"
+        },
+        {
+          "path": "countries/AO.js",
+          "kind": "import-statement",
+          "original": "../countries/AO.js"
+        },
+        {
+          "path": "countries/AR.js",
+          "kind": "import-statement",
+          "original": "../countries/AR.js"
+        },
+        {
+          "path": "countries/AS.js",
+          "kind": "import-statement",
+          "original": "../countries/AS.js"
+        },
+        {
+          "path": "countries/AT.js",
+          "kind": "import-statement",
+          "original": "../countries/AT.js"
+        },
+        {
+          "path": "countries/AU.js",
+          "kind": "import-statement",
+          "original": "../countries/AU.js"
+        },
+        {
+          "path": "countries/AW.js",
+          "kind": "import-statement",
+          "original": "../countries/AW.js"
+        },
+        {
+          "path": "countries/AX.js",
+          "kind": "import-statement",
+          "original": "../countries/AX.js"
+        },
+        {
+          "path": "countries/AZ.js",
+          "kind": "import-statement",
+          "original": "../countries/AZ.js"
+        },
+        {
+          "path": "countries/BA.js",
+          "kind": "import-statement",
+          "original": "../countries/BA.js"
+        },
+        {
+          "path": "countries/BB.js",
+          "kind": "import-statement",
+          "original": "../countries/BB.js"
+        },
+        {
+          "path": "countries/BD.js",
+          "kind": "import-statement",
+          "original": "../countries/BD.js"
+        },
+        {
+          "path": "countries/BE.js",
+          "kind": "import-statement",
+          "original": "../countries/BE.js"
+        },
+        {
+          "path": "countries/BF.js",
+          "kind": "import-statement",
+          "original": "../countries/BF.js"
+        },
+        {
+          "path": "countries/BG.js",
+          "kind": "import-statement",
+          "original": "../countries/BG.js"
+        },
+        {
+          "path": "countries/BH.js",
+          "kind": "import-statement",
+          "original": "../countries/BH.js"
+        },
+        {
+          "path": "countries/BI.js",
+          "kind": "import-statement",
+          "original": "../countries/BI.js"
+        },
+        {
+          "path": "countries/BJ.js",
+          "kind": "import-statement",
+          "original": "../countries/BJ.js"
+        },
+        {
+          "path": "countries/BL.js",
+          "kind": "import-statement",
+          "original": "../countries/BL.js"
+        },
+        {
+          "path": "countries/BM.js",
+          "kind": "import-statement",
+          "original": "../countries/BM.js"
+        },
+        {
+          "path": "countries/BN.js",
+          "kind": "import-statement",
+          "original": "../countries/BN.js"
+        },
+        {
+          "path": "countries/BO.js",
+          "kind": "import-statement",
+          "original": "../countries/BO.js"
+        },
+        {
+          "path": "countries/BQ.js",
+          "kind": "import-statement",
+          "original": "../countries/BQ.js"
+        },
+        {
+          "path": "countries/BR.js",
+          "kind": "import-statement",
+          "original": "../countries/BR.js"
+        },
+        {
+          "path": "countries/BS.js",
+          "kind": "import-statement",
+          "original": "../countries/BS.js"
+        },
+        {
+          "path": "countries/BT.js",
+          "kind": "import-statement",
+          "original": "../countries/BT.js"
+        },
+        {
+          "path": "countries/BW.js",
+          "kind": "import-statement",
+          "original": "../countries/BW.js"
+        },
+        {
+          "path": "countries/BY.js",
+          "kind": "import-statement",
+          "original": "../countries/BY.js"
+        },
+        {
+          "path": "countries/BZ.js",
+          "kind": "import-statement",
+          "original": "../countries/BZ.js"
+        },
+        {
+          "path": "countries/CA.js",
+          "kind": "import-statement",
+          "original": "../countries/CA.js"
+        },
+        {
+          "path": "countries/CC.js",
+          "kind": "import-statement",
+          "original": "../countries/CC.js"
+        },
+        {
+          "path": "countries/CD.js",
+          "kind": "import-statement",
+          "original": "../countries/CD.js"
+        },
+        {
+          "path": "countries/CF.js",
+          "kind": "import-statement",
+          "original": "../countries/CF.js"
+        },
+        {
+          "path": "countries/CG.js",
+          "kind": "import-statement",
+          "original": "../countries/CG.js"
+        },
+        {
+          "path": "countries/CH.js",
+          "kind": "import-statement",
+          "original": "../countries/CH.js"
+        },
+        {
+          "path": "countries/CI.js",
+          "kind": "import-statement",
+          "original": "../countries/CI.js"
+        },
+        {
+          "path": "countries/CK.js",
+          "kind": "import-statement",
+          "original": "../countries/CK.js"
+        },
+        {
+          "path": "countries/CL.js",
+          "kind": "import-statement",
+          "original": "../countries/CL.js"
+        },
+        {
+          "path": "countries/CM.js",
+          "kind": "import-statement",
+          "original": "../countries/CM.js"
+        },
+        {
+          "path": "countries/CN.js",
+          "kind": "import-statement",
+          "original": "../countries/CN.js"
+        },
+        {
+          "path": "countries/CO.js",
+          "kind": "import-statement",
+          "original": "../countries/CO.js"
+        },
+        {
+          "path": "countries/CR.js",
+          "kind": "import-statement",
+          "original": "../countries/CR.js"
+        },
+        {
+          "path": "countries/CU.js",
+          "kind": "import-statement",
+          "original": "../countries/CU.js"
+        },
+        {
+          "path": "countries/CV.js",
+          "kind": "import-statement",
+          "original": "../countries/CV.js"
+        },
+        {
+          "path": "countries/CW.js",
+          "kind": "import-statement",
+          "original": "../countries/CW.js"
+        },
+        {
+          "path": "countries/CX.js",
+          "kind": "import-statement",
+          "original": "../countries/CX.js"
+        },
+        {
+          "path": "countries/CY.js",
+          "kind": "import-statement",
+          "original": "../countries/CY.js"
+        },
+        {
+          "path": "countries/CZ.js",
+          "kind": "import-statement",
+          "original": "../countries/CZ.js"
+        },
+        {
+          "path": "countries/DE.js",
+          "kind": "import-statement",
+          "original": "../countries/DE.js"
+        },
+        {
+          "path": "countries/DJ.js",
+          "kind": "import-statement",
+          "original": "../countries/DJ.js"
+        },
+        {
+          "path": "countries/DK.js",
+          "kind": "import-statement",
+          "original": "../countries/DK.js"
+        },
+        {
+          "path": "countries/DM.js",
+          "kind": "import-statement",
+          "original": "../countries/DM.js"
+        },
+        {
+          "path": "countries/DO.js",
+          "kind": "import-statement",
+          "original": "../countries/DO.js"
+        },
+        {
+          "path": "countries/DZ.js",
+          "kind": "import-statement",
+          "original": "../countries/DZ.js"
+        },
+        {
+          "path": "countries/EC.js",
+          "kind": "import-statement",
+          "original": "../countries/EC.js"
+        },
+        {
+          "path": "countries/EE.js",
+          "kind": "import-statement",
+          "original": "../countries/EE.js"
+        },
+        {
+          "path": "countries/EG.js",
+          "kind": "import-statement",
+          "original": "../countries/EG.js"
+        },
+        {
+          "path": "countries/EH.js",
+          "kind": "import-statement",
+          "original": "../countries/EH.js"
+        },
+        {
+          "path": "countries/ER.js",
+          "kind": "import-statement",
+          "original": "../countries/ER.js"
+        },
+        {
+          "path": "countries/ES.js",
+          "kind": "import-statement",
+          "original": "../countries/ES.js"
+        },
+        {
+          "path": "countries/ET.js",
+          "kind": "import-statement",
+          "original": "../countries/ET.js"
+        },
+        {
+          "path": "countries/FI.js",
+          "kind": "import-statement",
+          "original": "../countries/FI.js"
+        },
+        {
+          "path": "countries/FJ.js",
+          "kind": "import-statement",
+          "original": "../countries/FJ.js"
+        },
+        {
+          "path": "countries/FK.js",
+          "kind": "import-statement",
+          "original": "../countries/FK.js"
+        },
+        {
+          "path": "countries/FM.js",
+          "kind": "import-statement",
+          "original": "../countries/FM.js"
+        },
+        {
+          "path": "countries/FO.js",
+          "kind": "import-statement",
+          "original": "../countries/FO.js"
+        },
+        {
+          "path": "countries/FR.js",
+          "kind": "import-statement",
+          "original": "../countries/FR.js"
+        },
+        {
+          "path": "countries/GA.js",
+          "kind": "import-statement",
+          "original": "../countries/GA.js"
+        },
+        {
+          "path": "countries/GB.js",
+          "kind": "import-statement",
+          "original": "../countries/GB.js"
+        },
+        {
+          "path": "countries/GD.js",
+          "kind": "import-statement",
+          "original": "../countries/GD.js"
+        },
+        {
+          "path": "countries/GE.js",
+          "kind": "import-statement",
+          "original": "../countries/GE.js"
+        },
+        {
+          "path": "countries/GF.js",
+          "kind": "import-statement",
+          "original": "../countries/GF.js"
+        },
+        {
+          "path": "countries/GG.js",
+          "kind": "import-statement",
+          "original": "../countries/GG.js"
+        },
+        {
+          "path": "countries/GH.js",
+          "kind": "import-statement",
+          "original": "../countries/GH.js"
+        },
+        {
+          "path": "countries/GI.js",
+          "kind": "import-statement",
+          "original": "../countries/GI.js"
+        },
+        {
+          "path": "countries/GL.js",
+          "kind": "import-statement",
+          "original": "../countries/GL.js"
+        },
+        {
+          "path": "countries/GM.js",
+          "kind": "import-statement",
+          "original": "../countries/GM.js"
+        },
+        {
+          "path": "countries/GN.js",
+          "kind": "import-statement",
+          "original": "../countries/GN.js"
+        },
+        {
+          "path": "countries/GP.js",
+          "kind": "import-statement",
+          "original": "../countries/GP.js"
+        },
+        {
+          "path": "countries/GQ.js",
+          "kind": "import-statement",
+          "original": "../countries/GQ.js"
+        },
+        {
+          "path": "countries/GR.js",
+          "kind": "import-statement",
+          "original": "../countries/GR.js"
+        },
+        {
+          "path": "countries/GT.js",
+          "kind": "import-statement",
+          "original": "../countries/GT.js"
+        },
+        {
+          "path": "countries/GU.js",
+          "kind": "import-statement",
+          "original": "../countries/GU.js"
+        },
+        {
+          "path": "countries/GW.js",
+          "kind": "import-statement",
+          "original": "../countries/GW.js"
+        },
+        {
+          "path": "countries/GY.js",
+          "kind": "import-statement",
+          "original": "../countries/GY.js"
+        },
+        {
+          "path": "countries/HK.js",
+          "kind": "import-statement",
+          "original": "../countries/HK.js"
+        },
+        {
+          "path": "countries/HN.js",
+          "kind": "import-statement",
+          "original": "../countries/HN.js"
+        },
+        {
+          "path": "countries/HR.js",
+          "kind": "import-statement",
+          "original": "../countries/HR.js"
+        },
+        {
+          "path": "countries/HT.js",
+          "kind": "import-statement",
+          "original": "../countries/HT.js"
+        },
+        {
+          "path": "countries/HU.js",
+          "kind": "import-statement",
+          "original": "../countries/HU.js"
+        },
+        {
+          "path": "countries/ID.js",
+          "kind": "import-statement",
+          "original": "../countries/ID.js"
+        },
+        {
+          "path": "countries/IE.js",
+          "kind": "import-statement",
+          "original": "../countries/IE.js"
+        },
+        {
+          "path": "countries/IL.js",
+          "kind": "import-statement",
+          "original": "../countries/IL.js"
+        },
+        {
+          "path": "countries/IM.js",
+          "kind": "import-statement",
+          "original": "../countries/IM.js"
+        },
+        {
+          "path": "countries/IN.js",
+          "kind": "import-statement",
+          "original": "../countries/IN.js"
+        },
+        {
+          "path": "countries/IO.js",
+          "kind": "import-statement",
+          "original": "../countries/IO.js"
+        },
+        {
+          "path": "countries/IQ.js",
+          "kind": "import-statement",
+          "original": "../countries/IQ.js"
+        },
+        {
+          "path": "countries/IR.js",
+          "kind": "import-statement",
+          "original": "../countries/IR.js"
+        },
+        {
+          "path": "countries/IS.js",
+          "kind": "import-statement",
+          "original": "../countries/IS.js"
+        },
+        {
+          "path": "countries/IT.js",
+          "kind": "import-statement",
+          "original": "../countries/IT.js"
+        },
+        {
+          "path": "countries/JE.js",
+          "kind": "import-statement",
+          "original": "../countries/JE.js"
+        },
+        {
+          "path": "countries/JM.js",
+          "kind": "import-statement",
+          "original": "../countries/JM.js"
+        },
+        {
+          "path": "countries/JO.js",
+          "kind": "import-statement",
+          "original": "../countries/JO.js"
+        },
+        {
+          "path": "countries/JP.js",
+          "kind": "import-statement",
+          "original": "../countries/JP.js"
+        },
+        {
+          "path": "countries/KE.js",
+          "kind": "import-statement",
+          "original": "../countries/KE.js"
+        },
+        {
+          "path": "countries/KG.js",
+          "kind": "import-statement",
+          "original": "../countries/KG.js"
+        },
+        {
+          "path": "countries/KH.js",
+          "kind": "import-statement",
+          "original": "../countries/KH.js"
+        },
+        {
+          "path": "countries/KI.js",
+          "kind": "import-statement",
+          "original": "../countries/KI.js"
+        },
+        {
+          "path": "countries/KM.js",
+          "kind": "import-statement",
+          "original": "../countries/KM.js"
+        },
+        {
+          "path": "countries/KN.js",
+          "kind": "import-statement",
+          "original": "../countries/KN.js"
+        },
+        {
+          "path": "countries/KP.js",
+          "kind": "import-statement",
+          "original": "../countries/KP.js"
+        },
+        {
+          "path": "countries/KR.js",
+          "kind": "import-statement",
+          "original": "../countries/KR.js"
+        },
+        {
+          "path": "countries/KW.js",
+          "kind": "import-statement",
+          "original": "../countries/KW.js"
+        },
+        {
+          "path": "countries/KY.js",
+          "kind": "import-statement",
+          "original": "../countries/KY.js"
+        },
+        {
+          "path": "countries/KZ.js",
+          "kind": "import-statement",
+          "original": "../countries/KZ.js"
+        },
+        {
+          "path": "countries/LA.js",
+          "kind": "import-statement",
+          "original": "../countries/LA.js"
+        },
+        {
+          "path": "countries/LB.js",
+          "kind": "import-statement",
+          "original": "../countries/LB.js"
+        },
+        {
+          "path": "countries/LC.js",
+          "kind": "import-statement",
+          "original": "../countries/LC.js"
+        },
+        {
+          "path": "countries/LI.js",
+          "kind": "import-statement",
+          "original": "../countries/LI.js"
+        },
+        {
+          "path": "countries/LK.js",
+          "kind": "import-statement",
+          "original": "../countries/LK.js"
+        },
+        {
+          "path": "countries/LR.js",
+          "kind": "import-statement",
+          "original": "../countries/LR.js"
+        },
+        {
+          "path": "countries/LS.js",
+          "kind": "import-statement",
+          "original": "../countries/LS.js"
+        },
+        {
+          "path": "countries/LT.js",
+          "kind": "import-statement",
+          "original": "../countries/LT.js"
+        },
+        {
+          "path": "countries/LU.js",
+          "kind": "import-statement",
+          "original": "../countries/LU.js"
+        },
+        {
+          "path": "countries/LV.js",
+          "kind": "import-statement",
+          "original": "../countries/LV.js"
+        },
+        {
+          "path": "countries/LY.js",
+          "kind": "import-statement",
+          "original": "../countries/LY.js"
+        },
+        {
+          "path": "countries/MA.js",
+          "kind": "import-statement",
+          "original": "../countries/MA.js"
+        },
+        {
+          "path": "countries/MC.js",
+          "kind": "import-statement",
+          "original": "../countries/MC.js"
+        },
+        {
+          "path": "countries/MD.js",
+          "kind": "import-statement",
+          "original": "../countries/MD.js"
+        },
+        {
+          "path": "countries/ME.js",
+          "kind": "import-statement",
+          "original": "../countries/ME.js"
+        },
+        {
+          "path": "countries/MF.js",
+          "kind": "import-statement",
+          "original": "../countries/MF.js"
+        },
+        {
+          "path": "countries/MG.js",
+          "kind": "import-statement",
+          "original": "../countries/MG.js"
+        },
+        {
+          "path": "countries/MH.js",
+          "kind": "import-statement",
+          "original": "../countries/MH.js"
+        },
+        {
+          "path": "countries/MK.js",
+          "kind": "import-statement",
+          "original": "../countries/MK.js"
+        },
+        {
+          "path": "countries/ML.js",
+          "kind": "import-statement",
+          "original": "../countries/ML.js"
+        },
+        {
+          "path": "countries/MM.js",
+          "kind": "import-statement",
+          "original": "../countries/MM.js"
+        },
+        {
+          "path": "countries/MN.js",
+          "kind": "import-statement",
+          "original": "../countries/MN.js"
+        },
+        {
+          "path": "countries/MO.js",
+          "kind": "import-statement",
+          "original": "../countries/MO.js"
+        },
+        {
+          "path": "countries/MP.js",
+          "kind": "import-statement",
+          "original": "../countries/MP.js"
+        },
+        {
+          "path": "countries/MQ.js",
+          "kind": "import-statement",
+          "original": "../countries/MQ.js"
+        },
+        {
+          "path": "countries/MR.js",
+          "kind": "import-statement",
+          "original": "../countries/MR.js"
+        },
+        {
+          "path": "countries/MS.js",
+          "kind": "import-statement",
+          "original": "../countries/MS.js"
+        },
+        {
+          "path": "countries/MT.js",
+          "kind": "import-statement",
+          "original": "../countries/MT.js"
+        },
+        {
+          "path": "countries/MU.js",
+          "kind": "import-statement",
+          "original": "../countries/MU.js"
+        },
+        {
+          "path": "countries/MV.js",
+          "kind": "import-statement",
+          "original": "../countries/MV.js"
+        },
+        {
+          "path": "countries/MW.js",
+          "kind": "import-statement",
+          "original": "../countries/MW.js"
+        },
+        {
+          "path": "countries/MX.js",
+          "kind": "import-statement",
+          "original": "../countries/MX.js"
+        },
+        {
+          "path": "countries/MY.js",
+          "kind": "import-statement",
+          "original": "../countries/MY.js"
+        },
+        {
+          "path": "countries/MZ.js",
+          "kind": "import-statement",
+          "original": "../countries/MZ.js"
+        },
+        {
+          "path": "countries/NA.js",
+          "kind": "import-statement",
+          "original": "../countries/NA.js"
+        },
+        {
+          "path": "countries/NC.js",
+          "kind": "import-statement",
+          "original": "../countries/NC.js"
+        },
+        {
+          "path": "countries/NE.js",
+          "kind": "import-statement",
+          "original": "../countries/NE.js"
+        },
+        {
+          "path": "countries/NF.js",
+          "kind": "import-statement",
+          "original": "../countries/NF.js"
+        },
+        {
+          "path": "countries/NG.js",
+          "kind": "import-statement",
+          "original": "../countries/NG.js"
+        },
+        {
+          "path": "countries/NI.js",
+          "kind": "import-statement",
+          "original": "../countries/NI.js"
+        },
+        {
+          "path": "countries/NL.js",
+          "kind": "import-statement",
+          "original": "../countries/NL.js"
+        },
+        {
+          "path": "countries/NO.js",
+          "kind": "import-statement",
+          "original": "../countries/NO.js"
+        },
+        {
+          "path": "countries/NP.js",
+          "kind": "import-statement",
+          "original": "../countries/NP.js"
+        },
+        {
+          "path": "countries/NR.js",
+          "kind": "import-statement",
+          "original": "../countries/NR.js"
+        },
+        {
+          "path": "countries/NU.js",
+          "kind": "import-statement",
+          "original": "../countries/NU.js"
+        },
+        {
+          "path": "countries/NZ.js",
+          "kind": "import-statement",
+          "original": "../countries/NZ.js"
+        },
+        {
+          "path": "countries/OM.js",
+          "kind": "import-statement",
+          "original": "../countries/OM.js"
+        },
+        {
+          "path": "countries/PA.js",
+          "kind": "import-statement",
+          "original": "../countries/PA.js"
+        },
+        {
+          "path": "countries/PE.js",
+          "kind": "import-statement",
+          "original": "../countries/PE.js"
+        },
+        {
+          "path": "countries/PF.js",
+          "kind": "import-statement",
+          "original": "../countries/PF.js"
+        },
+        {
+          "path": "countries/PG.js",
+          "kind": "import-statement",
+          "original": "../countries/PG.js"
+        },
+        {
+          "path": "countries/PH.js",
+          "kind": "import-statement",
+          "original": "../countries/PH.js"
+        },
+        {
+          "path": "countries/PK.js",
+          "kind": "import-statement",
+          "original": "../countries/PK.js"
+        },
+        {
+          "path": "countries/PL.js",
+          "kind": "import-statement",
+          "original": "../countries/PL.js"
+        },
+        {
+          "path": "countries/PM.js",
+          "kind": "import-statement",
+          "original": "../countries/PM.js"
+        },
+        {
+          "path": "countries/PR.js",
+          "kind": "import-statement",
+          "original": "../countries/PR.js"
+        },
+        {
+          "path": "countries/PS.js",
+          "kind": "import-statement",
+          "original": "../countries/PS.js"
+        },
+        {
+          "path": "countries/PT.js",
+          "kind": "import-statement",
+          "original": "../countries/PT.js"
+        },
+        {
+          "path": "countries/PW.js",
+          "kind": "import-statement",
+          "original": "../countries/PW.js"
+        },
+        {
+          "path": "countries/PY.js",
+          "kind": "import-statement",
+          "original": "../countries/PY.js"
+        },
+        {
+          "path": "countries/QA.js",
+          "kind": "import-statement",
+          "original": "../countries/QA.js"
+        },
+        {
+          "path": "countries/RE.js",
+          "kind": "import-statement",
+          "original": "../countries/RE.js"
+        },
+        {
+          "path": "countries/RO.js",
+          "kind": "import-statement",
+          "original": "../countries/RO.js"
+        },
+        {
+          "path": "countries/RS.js",
+          "kind": "import-statement",
+          "original": "../countries/RS.js"
+        },
+        {
+          "path": "countries/RU.js",
+          "kind": "import-statement",
+          "original": "../countries/RU.js"
+        },
+        {
+          "path": "countries/RW.js",
+          "kind": "import-statement",
+          "original": "../countries/RW.js"
+        },
+        {
+          "path": "countries/SA.js",
+          "kind": "import-statement",
+          "original": "../countries/SA.js"
+        },
+        {
+          "path": "countries/SB.js",
+          "kind": "import-statement",
+          "original": "../countries/SB.js"
+        },
+        {
+          "path": "countries/SC.js",
+          "kind": "import-statement",
+          "original": "../countries/SC.js"
+        },
+        {
+          "path": "countries/SD.js",
+          "kind": "import-statement",
+          "original": "../countries/SD.js"
+        },
+        {
+          "path": "countries/SE.js",
+          "kind": "import-statement",
+          "original": "../countries/SE.js"
+        },
+        {
+          "path": "countries/SG.js",
+          "kind": "import-statement",
+          "original": "../countries/SG.js"
+        },
+        {
+          "path": "countries/SH.js",
+          "kind": "import-statement",
+          "original": "../countries/SH.js"
+        },
+        {
+          "path": "countries/SI.js",
+          "kind": "import-statement",
+          "original": "../countries/SI.js"
+        },
+        {
+          "path": "countries/SJ.js",
+          "kind": "import-statement",
+          "original": "../countries/SJ.js"
+        },
+        {
+          "path": "countries/SK.js",
+          "kind": "import-statement",
+          "original": "../countries/SK.js"
+        },
+        {
+          "path": "countries/SL.js",
+          "kind": "import-statement",
+          "original": "../countries/SL.js"
+        },
+        {
+          "path": "countries/SM.js",
+          "kind": "import-statement",
+          "original": "../countries/SM.js"
+        },
+        {
+          "path": "countries/SN.js",
+          "kind": "import-statement",
+          "original": "../countries/SN.js"
+        },
+        {
+          "path": "countries/SO.js",
+          "kind": "import-statement",
+          "original": "../countries/SO.js"
+        },
+        {
+          "path": "countries/SR.js",
+          "kind": "import-statement",
+          "original": "../countries/SR.js"
+        },
+        {
+          "path": "countries/SS.js",
+          "kind": "import-statement",
+          "original": "../countries/SS.js"
+        },
+        {
+          "path": "countries/ST.js",
+          "kind": "import-statement",
+          "original": "../countries/ST.js"
+        },
+        {
+          "path": "countries/SV.js",
+          "kind": "import-statement",
+          "original": "../countries/SV.js"
+        },
+        {
+          "path": "countries/SX.js",
+          "kind": "import-statement",
+          "original": "../countries/SX.js"
+        },
+        {
+          "path": "countries/SY.js",
+          "kind": "import-statement",
+          "original": "../countries/SY.js"
+        },
+        {
+          "path": "countries/SZ.js",
+          "kind": "import-statement",
+          "original": "../countries/SZ.js"
+        },
+        {
+          "path": "countries/TA.js",
+          "kind": "import-statement",
+          "original": "../countries/TA.js"
+        },
+        {
+          "path": "countries/TC.js",
+          "kind": "import-statement",
+          "original": "../countries/TC.js"
+        },
+        {
+          "path": "countries/TD.js",
+          "kind": "import-statement",
+          "original": "../countries/TD.js"
+        },
+        {
+          "path": "countries/TG.js",
+          "kind": "import-statement",
+          "original": "../countries/TG.js"
+        },
+        {
+          "path": "countries/TH.js",
+          "kind": "import-statement",
+          "original": "../countries/TH.js"
+        },
+        {
+          "path": "countries/TJ.js",
+          "kind": "import-statement",
+          "original": "../countries/TJ.js"
+        },
+        {
+          "path": "countries/TK.js",
+          "kind": "import-statement",
+          "original": "../countries/TK.js"
+        },
+        {
+          "path": "countries/TL.js",
+          "kind": "import-statement",
+          "original": "../countries/TL.js"
+        },
+        {
+          "path": "countries/TM.js",
+          "kind": "import-statement",
+          "original": "../countries/TM.js"
+        },
+        {
+          "path": "countries/TN.js",
+          "kind": "import-statement",
+          "original": "../countries/TN.js"
+        },
+        {
+          "path": "countries/TO.js",
+          "kind": "import-statement",
+          "original": "../countries/TO.js"
+        },
+        {
+          "path": "countries/TR.js",
+          "kind": "import-statement",
+          "original": "../countries/TR.js"
+        },
+        {
+          "path": "countries/TT.js",
+          "kind": "import-statement",
+          "original": "../countries/TT.js"
+        },
+        {
+          "path": "countries/TV.js",
+          "kind": "import-statement",
+          "original": "../countries/TV.js"
+        },
+        {
+          "path": "countries/TW.js",
+          "kind": "import-statement",
+          "original": "../countries/TW.js"
+        },
+        {
+          "path": "countries/TZ.js",
+          "kind": "import-statement",
+          "original": "../countries/TZ.js"
+        },
+        {
+          "path": "countries/UA.js",
+          "kind": "import-statement",
+          "original": "../countries/UA.js"
+        },
+        {
+          "path": "countries/UG.js",
+          "kind": "import-statement",
+          "original": "../countries/UG.js"
+        },
+        {
+          "path": "countries/US.js",
+          "kind": "import-statement",
+          "original": "../countries/US.js"
+        },
+        {
+          "path": "countries/UY.js",
+          "kind": "import-statement",
+          "original": "../countries/UY.js"
+        },
+        {
+          "path": "countries/UZ.js",
+          "kind": "import-statement",
+          "original": "../countries/UZ.js"
+        },
+        {
+          "path": "countries/VA.js",
+          "kind": "import-statement",
+          "original": "../countries/VA.js"
+        },
+        {
+          "path": "countries/VC.js",
+          "kind": "import-statement",
+          "original": "../countries/VC.js"
+        },
+        {
+          "path": "countries/VE.js",
+          "kind": "import-statement",
+          "original": "../countries/VE.js"
+        },
+        {
+          "path": "countries/VG.js",
+          "kind": "import-statement",
+          "original": "../countries/VG.js"
+        },
+        {
+          "path": "countries/VI.js",
+          "kind": "import-statement",
+          "original": "../countries/VI.js"
+        },
+        {
+          "path": "countries/VN.js",
+          "kind": "import-statement",
+          "original": "../countries/VN.js"
+        },
+        {
+          "path": "countries/VU.js",
+          "kind": "import-statement",
+          "original": "../countries/VU.js"
+        },
+        {
+          "path": "countries/WF.js",
+          "kind": "import-statement",
+          "original": "../countries/WF.js"
+        },
+        {
+          "path": "countries/WS.js",
+          "kind": "import-statement",
+          "original": "../countries/WS.js"
+        },
+        {
+          "path": "countries/XK.js",
+          "kind": "import-statement",
+          "original": "../countries/XK.js"
+        },
+        {
+          "path": "countries/YE.js",
+          "kind": "import-statement",
+          "original": "../countries/YE.js"
+        },
+        {
+          "path": "countries/YT.js",
+          "kind": "import-statement",
+          "original": "../countries/YT.js"
+        },
+        {
+          "path": "countries/ZA.js",
+          "kind": "import-statement",
+          "original": "../countries/ZA.js"
+        },
+        {
+          "path": "countries/ZM.js",
+          "kind": "import-statement",
+          "original": "../countries/ZM.js"
+        },
+        {
+          "path": "countries/ZW.js",
+          "kind": "import-statement",
+          "original": "../countries/ZW.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "data/calling-codes.js": {
+      "bytes": 1412,
+      "imports": [],
+      "format": "esm"
+    },
+    "src/normalize.js": {
+      "bytes": 694,
+      "imports": [],
+      "format": "esm"
+    },
+    "src/index.js": {
+      "bytes": 24672,
+      "imports": [
+        {
+          "path": "data/calling-codes.js",
+          "kind": "import-statement",
+          "original": "../data/calling-codes.js"
+        },
+        {
+          "path": "src/normalize.js",
+          "kind": "import-statement",
+          "original": "./normalize.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/all.js": {
+      "bytes": 501,
+      "imports": [
+        {
+          "path": "data/all.js",
+          "kind": "import-statement",
+          "original": "../data/all.js"
+        },
+        {
+          "path": "src/index.js",
+          "kind": "import-statement",
+          "original": "./index.js"
+        },
+        {
+          "path": "src/index.js",
+          "kind": "import-statement",
+          "original": "./index.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "all-entry.js": {
+      "bytes": 29,
+      "imports": [
+        {
+          "path": "src/all.js",
+          "kind": "import-statement",
+          "original": "./src/all.js"
+        }
+      ],
+      "format": "esm"
+    }
+  },
+  "outputs": {
+    "stdin.js": {
+      "imports": [],
+      "exports": [
+        "PhoneParseError",
+        "createPhoneParser",
+        "formatPhoneNumber",
+        "getMetadataInfo",
+        "parsePhoneNumber",
+        "parsePhoneNumberOrThrow",
+        "phoneParser",
+        "validatePhoneNumber"
+      ],
+      "entryPoint": "all-entry.js",
+      "inputs": {
+        "data/provenance.js": {
+          "bytesInOutput": 287
+        },
+        "countries/001-800.js": {
+          "bytesInOutput": 582
+        },
+        "countries/001-808.js": {
+          "bytesInOutput": 546
+        },
+        "countries/001-870.js": {
+          "bytesInOutput": 734
+        },
+        "countries/001-878.js": {
+          "bytesInOutput": 546
+        },
+        "countries/001-881.js": {
+          "bytesInOutput": 721
+        },
+        "countries/001-882.js": {
+          "bytesInOutput": 2224
+        },
+        "countries/001-883.js": {
+          "bytesInOutput": 1358
+        },
+        "countries/001-888.js": {
+          "bytesInOutput": 533
+        },
+        "countries/001-979.js": {
+          "bytesInOutput": 564
+        },
+        "countries/AC.js": {
+          "bytesInOutput": 743
+        },
+        "countries/AD.js": {
+          "bytesInOutput": 1262
+        },
+        "countries/AE.js": {
+          "bytesInOutput": 1806
+        },
+        "countries/AF.js": {
+          "bytesInOutput": 979
+        },
+        "countries/AG.js": {
+          "bytesInOutput": 19439
+        },
+        "countries/AI.js": {
+          "bytesInOutput": 19342
+        },
+        "countries/AL.js": {
+          "bytesInOutput": 2172
+        },
+        "countries/AM.js": {
+          "bytesInOutput": 2003
+        },
+        "countries/AO.js": {
+          "bytesInOutput": 757
+        },
+        "countries/AR.js": {
+          "bytesInOutput": 10422
+        },
+        "countries/AS.js": {
+          "bytesInOutput": 19251
+        },
+        "countries/AT.js": {
+          "bytesInOutput": 3898
+        },
+        "countries/AU.js": {
+          "bytesInOutput": 5432
+        },
+        "countries/AW.js": {
+          "bytesInOutput": 1228
+        },
+        "countries/AX.js": {
+          "bytesInOutput": 3191
+        },
+        "countries/AZ.js": {
+          "bytesInOutput": 1888
+        },
+        "countries/BA.js": {
+          "bytesInOutput": 2151
+        },
+        "countries/BB.js": {
+          "bytesInOutput": 19672
+        },
+        "countries/BD.js": {
+          "bytesInOutput": 4559
+        },
+        "countries/BE.js": {
+          "bytesInOutput": 2106
+        },
+        "countries/BF.js": {
+          "bytesInOutput": 777
+        },
+        "countries/BG.js": {
+          "bytesInOutput": 2726
+        },
+        "countries/BH.js": {
+          "bytesInOutput": 1447
+        },
+        "countries/BI.js": {
+          "bytesInOutput": 778
+        },
+        "countries/BJ.js": {
+          "bytesInOutput": 754
+        },
+        "countries/BL.js": {
+          "bytesInOutput": 2362
+        },
+        "countries/BM.js": {
+          "bytesInOutput": 19229
+        },
+        "countries/BN.js": {
+          "bytesInOutput": 910
+        },
+        "countries/BO.js": {
+          "bytesInOutput": 1832
+        },
+        "countries/BQ.js": {
+          "bytesInOutput": 1460
+        },
+        "countries/BR.js": {
+          "bytesInOutput": 3005
+        },
+        "countries/BS.js": {
+          "bytesInOutput": 19567
+        },
+        "countries/BT.js": {
+          "bytesInOutput": 1120
+        },
+        "countries/BW.js": {
+          "bytesInOutput": 1931
+        },
+        "countries/BY.js": {
+          "bytesInOutput": 2950
+        },
+        "countries/BZ.js": {
+          "bytesInOutput": 1094
+        },
+        "countries/CA.js": {
+          "bytesInOutput": 19698
+        },
+        "countries/CC.js": {
+          "bytesInOutput": 4943
+        },
+        "countries/CD.js": {
+          "bytesInOutput": 1754
+        },
+        "countries/CF.js": {
+          "bytesInOutput": 883
+        },
+        "countries/CG.js": {
+          "bytesInOutput": 1099
+        },
+        "countries/CH.js": {
+          "bytesInOutput": 2049
+        },
+        "countries/CI.js": {
+          "bytesInOutput": 992
+        },
+        "countries/CK.js": {
+          "bytesInOutput": 729
+        },
+        "countries/CL.js": {
+          "bytesInOutput": 4047
+        },
+        "countries/CM.js": {
+          "bytesInOutput": 1050
+        },
+        "countries/CN.js": {
+          "bytesInOutput": 12736
+        },
+        "countries/CO.js": {
+          "bytesInOutput": 2076
+        },
+        "countries/CR.js": {
+          "bytesInOutput": 1598
+        },
+        "countries/CU.js": {
+          "bytesInOutput": 1711
+        },
+        "countries/CV.js": {
+          "bytesInOutput": 1087
+        },
+        "countries/CW.js": {
+          "bytesInOutput": 1667
+        },
+        "countries/CX.js": {
+          "bytesInOutput": 4961
+        },
+        "countries/CY.js": {
+          "bytesInOutput": 1299
+        },
+        "countries/CZ.js": {
+          "bytesInOutput": 2147
+        },
+        "countries/DE.js": {
+          "bytesInOutput": 7031
+        },
+        "countries/DJ.js": {
+          "bytesInOutput": 744
+        },
+        "countries/DK.js": {
+          "bytesInOutput": 1759
+        },
+        "countries/DM.js": {
+          "bytesInOutput": 19264
+        },
+        "countries/DO.js": {
+          "bytesInOutput": 19518
+        },
+        "countries/DZ.js": {
+          "bytesInOutput": 1759
+        },
+        "countries/EC.js": {
+          "bytesInOutput": 1641
+        },
+        "countries/EE.js": {
+          "bytesInOutput": 2406
+        },
+        "countries/EG.js": {
+          "bytesInOutput": 1696
+        },
+        "countries/EH.js": {
+          "bytesInOutput": 2047
+        },
+        "countries/ER.js": {
+          "bytesInOutput": 887
+        },
+        "countries/ES.js": {
+          "bytesInOutput": 2121
+        },
+        "countries/ET.js": {
+          "bytesInOutput": 1987
+        },
+        "countries/FI.js": {
+          "bytesInOutput": 3432
+        },
+        "countries/FJ.js": {
+          "bytesInOutput": 1130
+        },
+        "countries/FK.js": {
+          "bytesInOutput": 580
+        },
+        "countries/FM.js": {
+          "bytesInOutput": 1021
+        },
+        "countries/FO.js": {
+          "bytesInOutput": 1234
+        },
+        "countries/FR.js": {
+          "bytesInOutput": 2165
+        },
+        "countries/GA.js": {
+          "bytesInOutput": 1318
+        },
+        "countries/GB.js": {
+          "bytesInOutput": 7945
+        },
+        "countries/GD.js": {
+          "bytesInOutput": 19330
+        },
+        "countries/GE.js": {
+          "bytesInOutput": 2858
+        },
+        "countries/GF.js": {
+          "bytesInOutput": 1622
+        },
+        "countries/GG.js": {
+          "bytesInOutput": 6352
+        },
+        "countries/GH.js": {
+          "bytesInOutput": 1774
+        },
+        "countries/GI.js": {
+          "bytesInOutput": 921
+        },
+        "countries/GL.js": {
+          "bytesInOutput": 987
+        },
+        "countries/GM.js": {
+          "bytesInOutput": 1449
+        },
+        "countries/GN.js": {
+          "bytesInOutput": 1098
+        },
+        "countries/GP.js": {
+          "bytesInOutput": 2389
+        },
+        "countries/GQ.js": {
+          "bytesInOutput": 1192
+        },
+        "countries/GR.js": {
+          "bytesInOutput": 2543
+        },
+        "countries/GT.js": {
+          "bytesInOutput": 1125
+        },
+        "countries/GU.js": {
+          "bytesInOutput": 19614
+        },
+        "countries/GW.js": {
+          "bytesInOutput": 949
+        },
+        "countries/GY.js": {
+          "bytesInOutput": 1273
+        },
+        "countries/HK.js": {
+          "bytesInOutput": 3597
+        },
+        "countries/HN.js": {
+          "bytesInOutput": 1667
+        },
+        "countries/HR.js": {
+          "bytesInOutput": 2546
+        },
+        "countries/HT.js": {
+          "bytesInOutput": 1030
+        },
+        "countries/HU.js": {
+          "bytesInOutput": 1874
+        },
+        "countries/ID.js": {
+          "bytesInOutput": 4083
+        },
+        "countries/IE.js": {
+          "bytesInOutput": 3647
+        },
+        "countries/IL.js": {
+          "bytesInOutput": 3225
+        },
+        "countries/IM.js": {
+          "bytesInOutput": 6269
+        },
+        "countries/IN.js": {
+          "bytesInOutput": 9640
+        },
+        "countries/IO.js": {
+          "bytesInOutput": 667
+        },
+        "countries/IQ.js": {
+          "bytesInOutput": 1252
+        },
+        "countries/IR.js": {
+          "bytesInOutput": 2385
+        },
+        "countries/IS.js": {
+          "bytesInOutput": 2167
+        },
+        "countries/IT.js": {
+          "bytesInOutput": 4787
+        },
+        "countries/JE.js": {
+          "bytesInOutput": 6484
+        },
+        "countries/JM.js": {
+          "bytesInOutput": 19508
+        },
+        "countries/JO.js": {
+          "bytesInOutput": 2944
+        },
+        "countries/JP.js": {
+          "bytesInOutput": 7022
+        },
+        "countries/KE.js": {
+          "bytesInOutput": 1682
+        },
+        "countries/KG.js": {
+          "bytesInOutput": 1951
+        },
+        "countries/KH.js": {
+          "bytesInOutput": 1762
+        },
+        "countries/KI.js": {
+          "bytesInOutput": 1513
+        },
+        "countries/KM.js": {
+          "bytesInOutput": 809
+        },
+        "countries/KN.js": {
+          "bytesInOutput": 19244
+        },
+        "countries/KP.js": {
+          "bytesInOutput": 1349
+        },
+        "countries/KR.js": {
+          "bytesInOutput": 4192
+        },
+        "countries/KW.js": {
+          "bytesInOutput": 1682
+        },
+        "countries/KY.js": {
+          "bytesInOutput": 19404
+        },
+        "countries/KZ.js": {
+          "bytesInOutput": 4070
+        },
+        "countries/LA.js": {
+          "bytesInOutput": 1307
+        },
+        "countries/LB.js": {
+          "bytesInOutput": 1449
+        },
+        "countries/LC.js": {
+          "bytesInOutput": 19303
+        },
+        "countries/LI.js": {
+          "bytesInOutput": 2206
+        },
+        "countries/LK.js": {
+          "bytesInOutput": 1280
+        },
+        "countries/LR.js": {
+          "bytesInOutput": 1447
+        },
+        "countries/LS.js": {
+          "bytesInOutput": 828
+        },
+        "countries/LT.js": {
+          "bytesInOutput": 2001
+        },
+        "countries/LU.js": {
+          "bytesInOutput": 3138
+        },
+        "countries/LV.js": {
+          "bytesInOutput": 1178
+        },
+        "countries/LY.js": {
+          "bytesInOutput": 1195
+        },
+        "countries/MA.js": {
+          "bytesInOutput": 2167
+        },
+        "countries/MC.js": {
+          "bytesInOutput": 1556
+        },
+        "countries/MD.js": {
+          "bytesInOutput": 1762
+        },
+        "countries/ME.js": {
+          "bytesInOutput": 1548
+        },
+        "countries/MF.js": {
+          "bytesInOutput": 2381
+        },
+        "countries/MG.js": {
+          "bytesInOutput": 1080
+        },
+        "countries/MH.js": {
+          "bytesInOutput": 943
+        },
+        "countries/MK.js": {
+          "bytesInOutput": 2096
+        },
+        "countries/ML.js": {
+          "bytesInOutput": 1288
+        },
+        "countries/MM.js": {
+          "bytesInOutput": 4982
+        },
+        "countries/MN.js": {
+          "bytesInOutput": 2014
+        },
+        "countries/MO.js": {
+          "bytesInOutput": 1174
+        },
+        "countries/MP.js": {
+          "bytesInOutput": 19367
+        },
+        "countries/MQ.js": {
+          "bytesInOutput": 1663
+        },
+        "countries/MR.js": {
+          "bytesInOutput": 902
+        },
+        "countries/MS.js": {
+          "bytesInOutput": 19211
+        },
+        "countries/MT.js": {
+          "bytesInOutput": 1611
+        },
+        "countries/MU.js": {
+          "bytesInOutput": 1880
+        },
+        "countries/MV.js": {
+          "bytesInOutput": 1393
+        },
+        "countries/MW.js": {
+          "bytesInOutput": 1067
+        },
+        "countries/MX.js": {
+          "bytesInOutput": 3122
+        },
+        "countries/MY.js": {
+          "bytesInOutput": 3491
+        },
+        "countries/MZ.js": {
+          "bytesInOutput": 1002
+        },
+        "countries/NA.js": {
+          "bytesInOutput": 2311
+        },
+        "countries/NC.js": {
+          "bytesInOutput": 1142
+        },
+        "countries/NE.js": {
+          "bytesInOutput": 1257
+        },
+        "countries/NF.js": {
+          "bytesInOutput": 937
+        },
+        "countries/NG.js": {
+          "bytesInOutput": 2023
+        },
+        "countries/NI.js": {
+          "bytesInOutput": 989
+        },
+        "countries/NL.js": {
+          "bytesInOutput": 3549
+        },
+        "countries/NO.js": {
+          "bytesInOutput": 2370
+        },
+        "countries/NP.js": {
+          "bytesInOutput": 1654
+        },
+        "countries/NR.js": {
+          "bytesInOutput": 814
+        },
+        "countries/NU.js": {
+          "bytesInOutput": 734
+        },
+        "countries/NZ.js": {
+          "bytesInOutput": 2917
+        },
+        "countries/OM.js": {
+          "bytesInOutput": 1323
+        },
+        "countries/PA.js": {
+          "bytesInOutput": 2238
+        },
+        "countries/PE.js": {
+          "bytesInOutput": 2070
+        },
+        "countries/PF.js": {
+          "bytesInOutput": 1409
+        },
+        "countries/PG.js": {
+          "bytesInOutput": 1398
+        },
+        "countries/PH.js": {
+          "bytesInOutput": 2599
+        },
+        "countries/PK.js": {
+          "bytesInOutput": 3963
+        },
+        "countries/PL.js": {
+          "bytesInOutput": 2774
+        },
+        "countries/PM.js": {
+          "bytesInOutput": 1516
+        },
+        "countries/PR.js": {
+          "bytesInOutput": 19148
+        },
+        "countries/PS.js": {
+          "bytesInOutput": 1399
+        },
+        "countries/PT.js": {
+          "bytesInOutput": 2344
+        },
+        "countries/PW.js": {
+          "bytesInOutput": 981
+        },
+        "countries/PY.js": {
+          "bytesInOutput": 3116
+        },
+        "countries/QA.js": {
+          "bytesInOutput": 1204
+        },
+        "countries/RE.js": {
+          "bytesInOutput": 1973
+        },
+        "countries/RO.js": {
+          "bytesInOutput": 1985
+        },
+        "countries/RS.js": {
+          "bytesInOutput": 1783
+        },
+        "countries/RU.js": {
+          "bytesInOutput": 3573
+        },
+        "countries/RW.js": {
+          "bytesInOutput": 1322
+        },
+        "countries/SA.js": {
+          "bytesInOutput": 1672
+        },
+        "countries/SB.js": {
+          "bytesInOutput": 1123
+        },
+        "countries/SC.js": {
+          "bytesInOutput": 1125
+        },
+        "countries/SD.js": {
+          "bytesInOutput": 843
+        },
+        "countries/SE.js": {
+          "bytesInOutput": 5277
+        },
+        "countries/SG.js": {
+          "bytesInOutput": 1927
+        },
+        "countries/SH.js": {
+          "bytesInOutput": 920
+        },
+        "countries/SI.js": {
+          "bytesInOutput": 2037
+        },
+        "countries/SJ.js": {
+          "bytesInOutput": 2336
+        },
+        "countries/SK.js": {
+          "bytesInOutput": 2808
+        },
+        "countries/SL.js": {
+          "bytesInOutput": 879
+        },
+        "countries/SM.js": {
+          "bytesInOutput": 1306
+        },
+        "countries/SN.js": {
+          "bytesInOutput": 1372
+        },
+        "countries/SO.js": {
+          "bytesInOutput": 1739
+        },
+        "countries/SR.js": {
+          "bytesInOutput": 1357
+        },
+        "countries/SS.js": {
+          "bytesInOutput": 811
+        },
+        "countries/ST.js": {
+          "bytesInOutput": 754
+        },
+        "countries/SV.js": {
+          "bytesInOutput": 1416
+        },
+        "countries/SX.js": {
+          "bytesInOutput": 19234
+        },
+        "countries/SY.js": {
+          "bytesInOutput": 1155
+        },
+        "countries/SZ.js": {
+          "bytesInOutput": 1235
+        },
+        "countries/TA.js": {
+          "bytesInOutput": 704
+        },
+        "countries/TC.js": {
+          "bytesInOutput": 19344
+        },
+        "countries/TD.js": {
+          "bytesInOutput": 868
+        },
+        "countries/TG.js": {
+          "bytesInOutput": 809
+        },
+        "countries/TH.js": {
+          "bytesInOutput": 1700
+        },
+        "countries/TJ.js": {
+          "bytesInOutput": 1484
+        },
+        "countries/TK.js": {
+          "bytesInOutput": 644
+        },
+        "countries/TL.js": {
+          "bytesInOutput": 1201
+        },
+        "countries/TM.js": {
+          "bytesInOutput": 1372
+        },
+        "countries/TN.js": {
+          "bytesInOutput": 1214
+        },
+        "countries/TO.js": {
+          "bytesInOutput": 1447
+        },
+        "countries/TR.js": {
+          "bytesInOutput": 2751
+        },
+        "countries/TT.js": {
+          "bytesInOutput": 19456
+        },
+        "countries/TV.js": {
+          "bytesInOutput": 949
+        },
+        "countries/TW.js": {
+          "bytesInOutput": 3804
+        },
+        "countries/TZ.js": {
+          "bytesInOutput": 1800
+        },
+        "countries/UA.js": {
+          "bytesInOutput": 2146
+        },
+        "countries/UG.js": {
+          "bytesInOutput": 1777
+        },
+        "countries/US.js": {
+          "bytesInOutput": 20334
+        },
+        "countries/UY.js": {
+          "bytesInOutput": 2173
+        },
+        "countries/UZ.js": {
+          "bytesInOutput": 3267
+        },
+        "countries/VA.js": {
+          "bytesInOutput": 4309
+        },
+        "countries/VC.js": {
+          "bytesInOutput": 19405
+        },
+        "countries/VE.js": {
+          "bytesInOutput": 1329
+        },
+        "countries/VG.js": {
+          "bytesInOutput": 19291
+        },
+        "countries/VI.js": {
+          "bytesInOutput": 19455
+        },
+        "countries/VN.js": {
+          "bytesInOutput": 2780
+        },
+        "countries/VU.js": {
+          "bytesInOutput": 1208
+        },
+        "countries/WF.js": {
+          "bytesInOutput": 1207
+        },
+        "countries/WS.js": {
+          "bytesInOutput": 1180
+        },
+        "countries/XK.js": {
+          "bytesInOutput": 1626
+        },
+        "countries/YE.js": {
+          "bytesInOutput": 1155
+        },
+        "countries/YT.js": {
+          "bytesInOutput": 1753
+        },
+        "countries/ZA.js": {
+          "bytesInOutput": 2882
+        },
+        "countries/ZM.js": {
+          "bytesInOutput": 1356
+        },
+        "countries/ZW.js": {
+          "bytesInOutput": 2185
+        },
+        "data/all.js": {
+          "bytesInOutput": 778
+        },
+        "data/calling-codes.js": {
+          "bytesInOutput": 1266
+        },
+        "src/normalize.js": {
+          "bytesInOutput": 309
+        },
+        "src/index.js": {
+          "bytesInOutput": 14598
+        },
+        "src/all.js": {
+          "bytesInOutput": 100
+        },
+        "all-entry.js": {
+          "bytesInOutput": 0
+        }
+      },
+      "bytes": 979261
+    }
+  }
+}
